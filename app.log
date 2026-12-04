@@ -1,0 +1,959 @@
+2026-11-08 11:14:03,372 - INFO - User choice to retrieve a joke by category.
+2026-11-08 11:14:32,088 - INFO - User choice to fetch a dad-joke.
+2026-11-08 11:14:32,506 - INFO - Dad joke successfully retrieved
+2026-11-08 11:14:42,769 - INFO - User returned to the previous menu.
+2026-11-08 11:14:45,165 - INFO - User choice to fetch a knock-knock joke.
+2026-11-08 11:14:45,547 - INFO - HTTP-error with the official joke API. Statuscode: 503
+2026-11-08 11:14:59,874 - INFO - User choice to use the same settings for a new joke.
+2026-11-08 11:15:00,258 - INFO - HTTP-error with the official joke API. Statuscode: 503
+2026-11-08 11:15:06,142 - INFO - User returned to the previous menu.
+2026-11-08 11:15:08,288 - INFO - User choice to fetch a programming joke.
+2026-11-08 11:15:08,674 - INFO - HTTP-error with the official joke API. Statuscode: 503
+2026-11-08 11:15:17,083 - INFO - User returned to the previous menu.
+2026-11-08 11:15:28,524 - INFO - User returned to the main menu.
+2026-11-08 11:24:58,015 - INFO - User choice to retrieve a joke by category.
+2026-11-08 11:24:59,750 - INFO - User choice to fetch a programming joke.
+2026-11-08 11:25:00,152 - INFO - HTTP-error with the official joke API. Statuscode: 503
+2026-11-08 11:26:04,569 - INFO - User choice to retrieve a joke by category.
+2026-11-08 11:26:05,890 - INFO - User choice to fetch a programming joke.
+2026-11-08 11:26:06,276 - INFO - HTTP-error with the official joke API. Statuscode: 503
+2026-11-08 11:31:10,040 - INFO - User choice to retrieve a joke by category.
+2026-11-08 11:31:11,890 - INFO - User choice to fetch a general joke.
+2026-11-08 11:31:12,286 - INFO - HTTP-error with the official joke API. Statuscode: 503
+2026-11-08 11:31:50,892 - INFO - User returned to the previous menu.
+2026-11-08 11:32:36,124 - INFO - User returned to the main menu.
+2026-11-08 11:32:37,601 - INFO - User choice to close application.
+2026-11-08 11:37:29,678 - INFO - User choice to retrieve a joke by Keyword.
+2026-11-08 11:37:37,794 - INFO - User choice to search for 'shoe'.
+2026-11-08 11:37:38,175 - INFO - Dad joke successfully retrieved for search term: 'shoe'
+2026-11-08 11:37:46,958 - INFO - User returned to the previous menu.
+2026-11-08 11:37:49,403 - INFO - User returned to the main menu.
+2026-11-08 11:37:52,300 - INFO - User choice to retrieve a joke by category.
+2026-11-08 11:37:53,887 - INFO - User choice to fetch a general joke.
+2026-11-08 11:37:54,502 - INFO - HTTP-error with the official joke API. Statuscode: 503
+2026-11-08 11:38:19,971 - INFO - User returned to the previous menu.
+2026-11-08 11:38:33,440 - INFO - User returned to the main menu.
+2026-11-08 11:38:37,142 - INFO - User choice to close application.
+2026-11-08 11:56:27,237 - INFO - User choice to retrieve a joke by category.
+2026-11-08 11:56:29,161 - INFO - User choice to fetch a programming joke.
+2026-11-08 11:56:29,584 - INFO - HTTP-error with the official joke API. Statuscode: 503
+2026-11-08 14:43:34,168 - INFO - User choice to retrieve a joke by category.
+2026-11-08 14:43:35,903 - INFO - User choice to fetch a general joke.
+2026-11-08 14:43:36,328 - INFO - HTTP-error with the official joke API. Statuscode: 503
+2026-11-08 14:43:46,002 - INFO - User choice to fetch a dad-joke.
+2026-11-08 14:43:46,397 - INFO - Dad joke successfully retrieved
+2026-11-08 14:43:51,534 - INFO - User returned to the previous menu.
+2026-11-08 14:43:54,745 - INFO - User returned to the main menu.
+2026-11-08 14:43:57,111 - INFO - User choice to manage favorites jokes.
+2026-11-08 15:00:52,538 - INFO - User choice to manage favorites jokes.
+2026-11-08 15:04:54,881 - INFO - User choice to manage favorites jokes.
+2026-11-08 15:04:57,714 - WARNING - The user has not saved any jokes yet.
+2026-11-08 15:05:04,440 - INFO - User choice to retrieve a joke by category.
+2026-11-08 15:05:06,607 - INFO - User choice to fetch a general joke.
+2026-11-08 15:05:06,998 - INFO - HTTP-error with the official joke API. Statuscode: 503
+2026-11-08 15:05:11,098 - INFO - User choice to fetch a dad-joke.
+2026-11-08 15:05:11,523 - INFO - Dad joke successfully retrieved
+2026-11-08 15:05:22,178 - INFO - User choice to use the same settings for a new joke.
+2026-11-08 15:05:22,600 - INFO - Dad joke successfully retrieved
+2026-11-08 15:05:32,143 - INFO - User choice to use the same settings for a new joke.
+2026-11-08 15:05:32,524 - INFO - Dad joke successfully retrieved
+2026-11-08 15:05:41,565 - INFO - User choice to use the same settings for a new joke.
+2026-11-08 15:05:41,925 - INFO - Dad joke successfully retrieved
+2026-11-08 15:05:47,982 - INFO - User choice to use the same settings for a new joke.
+2026-11-08 15:05:48,355 - INFO - Dad joke successfully retrieved
+2026-11-08 15:05:54,225 - INFO - User chose to save joke ID: DImrciqWSCd
+2026-11-08 15:15:28,578 - INFO - User choice to retrieve a joke by category.
+2026-11-08 15:15:30,375 - INFO - User choice to fetch a dad-joke.
+2026-11-08 15:15:30,834 - INFO - Dad joke successfully retrieved
+2026-11-08 15:15:51,486 - INFO - User choice to use the same settings for a new joke.
+2026-11-08 15:15:51,970 - INFO - Dad joke successfully retrieved
+2026-11-08 15:15:56,334 - INFO - User chose to save joke ID: oGBIRKuPukb
+2026-11-08 15:15:56,336 - INFO - joke ID 'oGBIRKuPukb' successfully saved to 'dad_joke'.
+2026-11-08 15:16:00,802 - INFO - User choice to use the same settings for a new joke.
+2026-11-08 15:16:01,287 - INFO - Dad joke successfully retrieved
+2026-11-08 15:16:20,207 - INFO - User chose to save joke ID: s4Me29U0gqc
+2026-11-08 15:16:20,210 - INFO - joke ID 's4Me29U0gqc' successfully saved to 'dad_joke'.
+2026-11-08 16:25:39,284 - INFO - User choice to retrieve a joke by category.
+2026-11-08 16:25:41,857 - INFO - User choice to fetch a programming joke.
+2026-11-08 16:25:42,462 - ERROR - HTTP-error with the official joke API. Statuscode: 503
+2026-11-08 16:25:48,933 - INFO - User choice to fetch a dad-joke.
+2026-11-08 16:25:49,372 - INFO - Dad joke successfully retrieved
+2026-11-08 16:25:57,214 - INFO - User choice to fetch a dad-joke.
+2026-11-08 16:25:57,604 - INFO - Dad joke successfully retrieved
+2026-11-08 16:25:59,160 - INFO - User choice to fetch a dad-joke.
+2026-11-08 16:25:59,576 - INFO - Dad joke successfully retrieved
+2026-11-08 16:26:00,770 - INFO - User choice to fetch a dad-joke.
+2026-11-08 16:26:01,171 - INFO - Dad joke successfully retrieved
+2026-11-08 16:26:21,984 - INFO - User returned to the main menu.
+2026-11-08 16:26:24,572 - INFO - User choice to retrieve a joke by category.
+2026-11-08 16:26:25,663 - INFO - User choice to fetch a dad-joke.
+2026-11-08 16:26:26,028 - INFO - Dad joke successfully retrieved
+2026-11-08 16:32:06,195 - INFO - User choice to retrieve a joke by category.
+2026-11-08 16:32:07,523 - INFO - User choice to fetch a dad-joke.
+2026-11-08 16:32:08,107 - INFO - Dad joke successfully retrieved
+2026-11-08 16:32:14,793 - INFO - User choice to use the same settings for a new joke.
+2026-11-08 16:32:15,313 - INFO - Dad joke successfully retrieved
+2026-11-08 16:32:22,993 - INFO - User chose to save joke ID: zkO7wHJmrc
+2026-11-08 16:32:23,005 - INFO - joke ID 'zkO7wHJmrc' successfully saved to 'dad_joke'.
+2026-11-08 16:32:34,317 - INFO - User choice to use the same settings for a new joke.
+2026-11-08 16:32:34,763 - INFO - Dad joke successfully retrieved
+2026-11-08 16:32:57,414 - INFO - User chose to save joke ID: 82wHlbaapzd
+2026-11-08 16:32:57,416 - INFO - joke ID '82wHlbaapzd' successfully saved to 'dad_joke'.
+2026-11-08 16:33:14,141 - INFO - User returned to the previous menu.
+2026-11-08 16:33:17,553 - INFO - User choice to fetch a knock-knock joke.
+2026-11-08 16:33:18,509 - ERROR - HTTP-error with the official joke API. Statuscode: 503
+2026-11-08 16:33:26,070 - INFO - User returned to the main menu.
+2026-11-08 16:33:28,363 - INFO - User choice to close application.
+2026-11-08 16:45:06,506 - INFO - User choice to manage favorites jokes.
+2026-11-08 16:45:12,036 - INFO - User choice to view all favorites jokes.
+2026-11-08 16:45:40,902 - INFO - User choice to view all favorites jokes.
+2026-11-08 16:45:53,014 - WARNING - Invalid input chosen in favorites_menu: ''
+2026-11-08 16:47:54,417 - INFO - User choice to retrieve a joke by Keyword.
+2026-11-08 16:47:58,262 - INFO - User choice to search for 'shoe'.
+2026-11-08 16:47:58,778 - INFO - Dad joke successfully retrieved for search term: 'shoe'
+2026-11-08 16:48:18,872 - INFO - User chose to save joke ID: 8hVnbxcp4wc
+2026-11-08 16:48:18,874 - INFO - joke ID '8hVnbxcp4wc' successfully saved to 'keyword'.
+2026-11-08 16:48:45,556 - INFO - User returned to the previous menu.
+2026-11-08 16:48:45,946 - INFO - Dad joke successfully retrieved for search term: 'shoe'
+2026-11-08 16:48:49,954 - INFO - User returned to the main menu.
+2026-11-08 16:48:52,719 - INFO - User choice to manage favorites jokes.
+2026-11-08 16:49:02,729 - INFO - User choice to view dad-jokes.
+2026-11-08 16:49:46,113 - WARNING - Invalid input chosen in favorites_menu: ''
+2026-11-08 16:49:55,560 - INFO - User choice to view all favorites jokes.
+2026-11-08 16:59:34,766 - WARNING - Invalid input chosen in favorites_menu: ''
+2026-11-08 16:59:38,535 - INFO - User returned to the main menu.
+2026-11-08 16:59:40,778 - INFO - User choice to close application.
+2026-11-10 08:39:37,164 - INFO - User choice to retrieve a joke by category.
+2026-11-10 08:39:38,441 - INFO - User choice to fetch a general joke.
+2026-11-10 08:39:39,323 - ERROR - HTTP-error with the official joke API. Statuscode: 503
+2026-11-10 08:39:59,161 - WARNING - Invalid input chosen in category_menu: ''
+2026-11-10 08:40:03,213 - INFO - User returned to the main menu.
+2026-11-10 08:40:05,624 - INFO - User choice to close application.
+2026-11-10 09:01:00,307 - INFO - User choice to retrieve a joke by Keyword.
+2026-11-10 09:01:04,888 - INFO - User choice to search for 'yes'.
+2026-11-10 09:01:05,269 - INFO - Dad joke successfully retrieved for search term: 'yes'
+2026-11-10 09:01:13,668 - INFO - User chose to save joke ID: 2o4MZ8pjNuc
+2026-11-10 09:01:13,669 - INFO - joke ID '2o4MZ8pjNuc' successfully saved to 'dad_joke'.
+2026-11-10 09:02:18,024 - INFO - User choice to retrieve a joke by Keyword.
+2026-11-10 09:02:21,427 - INFO - User choice to search for 'egg'.
+2026-11-10 09:02:21,814 - INFO - Dad joke successfully retrieved for search term: 'egg'
+2026-11-10 09:02:26,899 - INFO - User chose to save joke ID: FdN7hiG6Uvc
+2026-11-10 09:02:26,901 - INFO - joke ID 'FdN7hiG6Uvc' successfully saved to 'dad_joke'.
+2026-11-10 09:02:29,253 - INFO - Dad joke successfully retrieved for search term: 'egg'
+2026-11-10 09:02:44,506 - INFO - User returned to the main menu.
+2026-11-10 09:02:46,134 - INFO - User choice to close application.
+2026-11-10 09:04:14,812 - INFO - User choice to retrieve a joke by Keyword.
+2026-11-10 09:04:17,641 - INFO - User choice to search for 'shoe'.
+2026-11-10 09:04:18,028 - INFO - Dad joke successfully retrieved for search term: 'shoe'
+2026-11-10 09:13:38,186 - INFO - User choice to retrieve a joke by Keyword.
+2026-11-10 09:13:48,777 - INFO - User choice to search for 'garden'.
+2026-11-10 09:13:49,172 - INFO - Dad joke successfully retrieved for search term: 'garden'
+2026-11-10 09:14:39,709 - INFO - User returned to the previous menu.
+2026-11-10 09:14:40,057 - INFO - Dad joke successfully retrieved for search term: 'garden'
+2026-11-10 09:14:43,109 - INFO - User returned to the main menu.
+2026-11-10 09:14:47,149 - INFO - User choice to manage favorites jokes.
+2026-11-10 09:32:08,194 - INFO - User choice to manage favorites jokes.
+2026-11-10 09:32:15,416 - INFO - User choice to view all favorites jokes.
+2026-11-10 09:37:07,462 - INFO - User choice to manage favorites jokes.
+2026-11-10 09:37:10,752 - INFO - User choice to view all favorites jokes.
+2026-11-10 09:39:21,122 - INFO - User choice to manage favorites jokes.
+2026-11-10 09:39:25,167 - INFO - User choice to view all favorites jokes.
+2026-11-10 09:41:01,613 - INFO - User choice to manage favorites jokes.
+2026-11-10 09:41:03,219 - INFO - User choice to view all favorites jokes.
+2026-11-10 09:44:34,350 - INFO - User choice to retrieve a joke by category.
+2026-11-10 09:44:39,026 - INFO - User choice to fetch a programming joke.
+2026-11-10 09:44:39,468 - ERROR - HTTP-error with the official joke API. Statuscode: 503
+2026-11-10 09:44:50,755 - INFO - User choice to fetch a dad-joke.
+2026-11-10 09:44:51,140 - INFO - Dad joke successfully retrieved
+2026-11-10 09:45:00,380 - INFO - User chose to save joke ID: tkji39992Ed
+2026-11-10 09:45:00,382 - INFO - joke ID 'tkji39992Ed' successfully saved to 'dad_joke'.
+2026-11-10 09:45:09,045 - INFO - User returned to the main menu.
+2026-11-10 09:45:12,594 - INFO - User choice to retrieve a joke by Keyword.
+2026-11-10 09:45:18,533 - INFO - User choice to search for 'tree'.
+2026-11-10 09:45:18,870 - INFO - Dad joke successfully retrieved for search term: 'tree'
+2026-11-10 09:45:26,192 - INFO - User chose to save joke ID: AIm3w5hiyd
+2026-11-10 09:45:26,203 - INFO - joke ID 'AIm3w5hiyd' successfully saved to 'dad_joke'.
+2026-11-10 09:45:27,843 - INFO - Dad joke successfully retrieved for search term: 'tree'
+2026-11-10 09:45:33,777 - INFO - User returned to the main menu.
+2026-11-10 09:45:35,336 - INFO - User choice to manage favorites jokes.
+2026-11-10 09:45:43,482 - INFO - User choice to view dad-jokes.
+2026-11-10 09:46:01,754 - INFO - User choice to view all favorites jokes.
+2026-11-10 09:46:14,067 - WARNING - Invalid input chosen in favorites_menu: ''
+2026-11-10 09:46:28,781 - INFO - User choice to view dad-jokes.
+2026-11-10 10:01:38,547 - INFO - User choice to manage favorites jokes.
+2026-11-10 10:01:40,706 - INFO - User choice to view dad-jokes.
+2026-11-10 10:08:27,724 - INFO - User choice to manage favorites jokes.
+2026-11-10 10:08:33,613 - WARNING - The user has not saved any jokes yet.
+2026-11-10 10:08:41,622 - INFO - User choice to retrieve a joke by category.
+2026-11-10 10:08:43,120 - INFO - User choice to fetch a dad-jokes.
+2026-11-10 10:08:43,471 - INFO - Dad joke successfully retrieved
+2026-11-10 10:09:36,004 - INFO - User chose to save joke ID: ukOCYoWDQuc
+2026-11-10 10:09:36,005 - INFO - joke ID 'ukOCYoWDQuc' successfully saved to 'dad-jokes'.
+2026-11-10 10:09:40,596 - INFO - User choice to fetch a general joke.
+2026-11-10 10:09:41,465 - ERROR - HTTP-error with the official joke API. Statuscode: 503
+2026-11-10 10:09:45,940 - INFO - User choice to fetch a dad-jokes.
+2026-11-10 10:09:46,405 - INFO - Dad joke successfully retrieved
+2026-11-10 10:10:41,920 - INFO - User chose to save joke ID: Xn3wX8hi3Ed
+2026-11-10 10:10:41,932 - INFO - joke ID 'Xn3wX8hi3Ed' successfully saved to 'dad-jokes'.
+2026-11-10 10:10:45,134 - INFO - User choice to fetch a dad-jokes.
+2026-11-10 10:10:45,501 - INFO - Dad joke successfully retrieved
+2026-11-10 10:11:11,203 - INFO - User returned to the previous menu.
+2026-11-10 10:11:13,416 - INFO - User returned to the main menu.
+2026-11-10 10:11:15,964 - INFO - User choice to manage favorites jokes.
+2026-11-10 10:11:19,682 - INFO - User choice to view dad-jokes.
+2026-11-10 10:11:27,477 - INFO - User returned to the main menu.
+2026-11-10 10:11:32,966 - INFO - User choice to retrieve a joke by category.
+2026-11-10 10:11:34,420 - INFO - User choice to fetch a dad-jokes.
+2026-11-10 10:11:34,793 - INFO - Dad joke successfully retrieved
+2026-11-10 10:11:43,855 - INFO - User returned to the previous menu.
+2026-11-10 10:11:45,245 - INFO - User returned to the main menu.
+2026-11-10 10:11:46,784 - INFO - User choice to close application.
+2026-11-10 10:11:51,198 - INFO - User choice to retrieve a joke by category.
+2026-11-10 10:11:52,321 - INFO - User choice to fetch a dad-jokes.
+2026-11-10 10:11:52,691 - INFO - Dad joke successfully retrieved
+2026-11-10 10:12:01,224 - INFO - User chose to save joke ID: 0DdaxAX0orc
+2026-11-10 10:12:01,226 - INFO - joke ID '0DdaxAX0orc' successfully saved to 'dad-jokes'.
+2026-11-10 10:13:03,203 - INFO - User choice to fetch a general joke.
+2026-11-10 10:13:04,042 - ERROR - HTTP-error with the official joke API. Statuscode: 503
+2026-11-10 10:13:20,636 - INFO - User choice to fetch a dad-jokes.
+2026-11-10 10:13:20,999 - INFO - Dad joke successfully retrieved
+2026-11-10 10:13:30,049 - INFO - User chose to save joke ID: HtcNuHJBQCd
+2026-11-10 10:13:30,050 - INFO - joke ID 'HtcNuHJBQCd' successfully saved to 'dad-jokes'.
+2026-11-10 10:13:33,626 - INFO - User returned to the main menu.
+2026-11-10 10:14:06,842 - INFO - User choice to manage favorites jokes.
+2026-11-10 10:14:11,361 - INFO - User choice to view all favorites jokes.
+2026-11-10 10:14:19,886 - INFO - User choice to view all favorites jokes.
+2026-11-10 10:14:39,474 - WARNING - Invalid input chosen in favorites_menu: ''
+2026-11-10 10:14:39,960 - WARNING - Invalid input chosen in favorites_menu: ''
+2026-11-10 10:15:28,702 - INFO - User returned to the main menu.
+2026-11-10 10:15:30,659 - INFO - User choice to close application.
+2026-11-10 10:47:36,944 - INFO - User choice to close application.
+2026-11-10 10:47:44,398 - INFO - User choice to manage favorites jokes.
+2026-11-10 10:47:47,194 - INFO - User choice to view all favorites jokes.
+2026-11-10 10:52:09,774 - INFO - User choice to manage favorites jokes.
+2026-11-10 10:52:11,714 - INFO - User choice to view dad-jokes.
+2026-11-10 10:52:19,596 - WARNING - Invalid input chosen in favorites_menu: ''
+2026-11-10 10:52:41,755 - INFO - User choice to view all favorites jokes.
+2026-11-10 10:53:25,886 - INFO - User choice to manage favorites jokes.
+2026-11-10 10:53:29,730 - INFO - User choice to view dad-jokes.
+2026-11-10 10:54:49,514 - WARNING - Invalid input chosen in favorites_menu: ''
+2026-11-10 10:54:55,530 - INFO - User choice to view all favorites jokes.
+2026-11-10 10:55:07,315 - WARNING - Invalid input chosen in favorites_menu: ''
+2026-11-10 10:58:28,858 - INFO - User choice to manage favorites jokes.
+2026-11-10 10:58:37,305 - INFO - User choice to view all favorites jokes.
+2026-11-10 10:58:48,147 - INFO - User choice to view dad-jokes.
+2026-11-10 10:59:40,449 - INFO - User choice to manage favorites jokes.
+2026-11-10 10:59:43,667 - INFO - User choice to view knock-knock jokes.
+2026-11-10 10:59:48,489 - INFO - User choice to view all favorites jokes.
+2026-11-10 10:59:53,137 - INFO - User choice to view dad-jokes.
+2026-11-10 13:33:04,562 - INFO - User choice to manage favorites jokes.
+2026-11-10 13:33:08,405 - INFO - User choice to view general jokes.
+2026-11-10 13:33:13,628 - INFO - User choice to view dad-jokes.
+2026-11-10 13:34:35,528 - INFO - Deleted favorite joke ID '0DdaxAX0orc'.
+2026-11-10 13:34:50,276 - INFO - User cancelled clearing favorites.
+2026-11-10 13:34:59,973 - INFO - Cleared all jokes in category 'dad-jokes'.
+2026-11-10 13:35:23,152 - INFO - User choice to view all favorites jokes.
+2026-11-10 13:35:33,076 - INFO - User returned to the main menu.
+2026-11-10 13:35:36,917 - INFO - User choice to retrieve a joke by category.
+2026-11-10 13:35:38,495 - INFO - User choice to fetch a dad-jokes.
+2026-11-10 13:35:39,003 - INFO - Dad joke successfully retrieved
+2026-11-10 13:35:47,425 - INFO - User chose to save joke ID: Q7pGY0Dt4Ed
+2026-11-10 13:35:47,426 - INFO - joke ID 'Q7pGY0Dt4Ed' successfully saved to 'dad-jokes'.
+2026-11-10 13:35:49,742 - INFO - User choice to fetch a dad-jokes.
+2026-11-10 13:35:50,102 - INFO - Dad joke successfully retrieved
+2026-11-10 13:36:05,517 - INFO - User chose to save joke ID: fii3Tv4hFd
+2026-11-10 13:36:05,518 - INFO - joke ID 'fii3Tv4hFd' successfully saved to 'dad-jokes'.
+2026-11-10 13:36:09,509 - INFO - User choice to fetch a general joke.
+2026-11-10 13:36:09,920 - ERROR - HTTP-error with the official joke API. Statuscode: 503
+2026-11-10 13:36:19,571 - INFO - User choice to fetch a dad-jokes.
+2026-11-10 13:36:19,948 - INFO - Dad joke successfully retrieved
+2026-11-10 13:36:32,568 - INFO - User chose to save joke ID: 21DQnbaaxc
+2026-11-10 13:36:32,576 - INFO - joke ID '21DQnbaaxc' successfully saved to 'dad-jokes'.
+2026-11-10 13:36:35,908 - WARNING - Invalid input chosen in category_menu: '6'
+2026-11-10 13:36:50,299 - INFO - User returned to the main menu.
+2026-11-10 13:36:59,453 - INFO - User choice to manage favorites jokes.
+2026-11-10 13:37:03,665 - INFO - User choice to view dad-jokes.
+2026-11-10 13:37:23,932 - INFO - Deleted favorite joke ID '21DQnbaaxc'.
+2026-11-10 13:37:56,636 - INFO - User returned from favorites management.
+2026-11-10 13:38:01,691 - INFO - User choice to view all favorites jokes.
+2026-11-10 13:38:11,577 - INFO - Entire favorites.json file deleted by user.
+2026-11-10 13:38:18,441 - INFO - User choice to manage favorites jokes.
+2026-11-10 13:38:58,871 - WARNING - The user has not saved any jokes yet.
+2026-11-10 13:39:30,288 - INFO - User choice to retrieve a joke by category.
+2026-11-10 13:39:31,121 - INFO - User choice to fetch a dad-jokes.
+2026-11-10 13:39:31,487 - INFO - Dad joke successfully retrieved
+2026-11-10 13:39:39,212 - INFO - User chose to save joke ID: usWLJeaUvc
+2026-11-10 13:39:39,213 - INFO - joke ID 'usWLJeaUvc' successfully saved to 'dad-jokes'.
+2026-11-10 13:39:42,294 - INFO - User choice to fetch a dad-jokes.
+2026-11-10 13:39:42,635 - INFO - Dad joke successfully retrieved
+2026-11-10 13:39:52,900 - INFO - User chose to save joke ID: IRZDtWSnWDd
+2026-11-10 13:39:52,910 - INFO - joke ID 'IRZDtWSnWDd' successfully saved to 'dad-jokes'.
+2026-11-10 13:39:54,913 - INFO - User choice to fetch a dad-jokes.
+2026-11-10 13:39:55,271 - INFO - Dad joke successfully retrieved
+2026-11-10 13:40:07,815 - INFO - User chose to save joke ID: 1oGYLu4T7Ed
+2026-11-10 13:40:07,823 - INFO - joke ID '1oGYLu4T7Ed' successfully saved to 'dad-jokes'.
+2026-11-10 13:40:10,750 - INFO - User choice to fetch a dad-jokes.
+2026-11-10 13:40:11,100 - INFO - Dad joke successfully retrieved
+2026-11-10 13:40:16,505 - INFO - User choice to use the same settings for a new joke.
+2026-11-10 13:40:16,505 - ERROR - Unknown category selected in menu_joke: 'dad-jokes'
+2026-11-10 13:40:29,459 - INFO - User choice to fetch a dad-jokes.
+2026-11-10 13:40:29,860 - INFO - Dad joke successfully retrieved
+2026-11-10 13:40:40,180 - INFO - User choice to use the same settings for a new joke.
+2026-11-10 13:40:40,181 - ERROR - Unknown category selected in menu_joke: 'dad-jokes'
+2026-11-10 13:41:14,274 - INFO - User returned to the main menu.
+2026-11-10 13:41:16,554 - INFO - User choice to close application.
+2026-11-10 13:44:03,990 - INFO - User choice to retrieve a joke by category.
+2026-11-10 13:44:06,244 - INFO - User choice to fetch a dad-jokes.
+2026-11-10 13:44:06,649 - INFO - Dad joke successfully retrieved
+2026-11-10 13:44:15,401 - INFO - User choice to use the same settings for a new joke.
+2026-11-10 13:44:15,772 - INFO - Dad joke successfully retrieved
+2026-11-10 13:44:23,077 - INFO - User returned to the previous menu.
+2026-11-10 13:44:24,824 - INFO - User returned to the main menu.
+2026-11-10 13:44:27,756 - INFO - User choice to retrieve a joke by Keyword.
+2026-11-10 13:45:11,561 - INFO - User choice to search for 'berry'.
+2026-11-10 13:45:11,932 - INFO - Dad joke successfully retrieved for search term: 'berry'
+2026-11-10 13:45:25,328 - INFO - User choice to use the same settings for a new joke.
+2026-11-10 13:45:25,919 - INFO - Dad joke successfully retrieved for search term: 'berry'
+2026-11-10 13:45:31,997 - INFO - User choice to use the same settings for a new joke.
+2026-11-10 13:45:32,359 - INFO - Dad joke successfully retrieved for search term: 'berry'
+2026-11-10 13:45:36,796 - INFO - User choice to use the same settings for a new joke.
+2026-11-10 13:45:37,181 - INFO - Dad joke successfully retrieved for search term: 'berry'
+2026-11-10 13:45:42,902 - INFO - User chose to save joke ID: UfiGljVKusc
+2026-11-10 13:45:42,904 - INFO - joke ID 'UfiGljVKusc' successfully saved to 'dad-jokes'.
+2026-11-10 13:45:46,418 - INFO - Dad joke successfully retrieved for search term: 'berry'
+2026-11-10 13:45:50,731 - INFO - User choice to search for 'berry'.
+2026-11-10 13:45:51,100 - INFO - Dad joke successfully retrieved for search term: 'berry'
+2026-11-10 13:45:57,452 - INFO - User chose to save joke ID: UfiGljVKusc
+2026-11-10 13:45:57,461 - INFO - Joke ID 'UfiGljVKusc' already saved in category 'dad-jokes'.
+2026-11-10 13:46:01,054 - INFO - Dad joke successfully retrieved for search term: 'berry'
+2026-11-10 13:46:14,084 - INFO - User returned to the main menu.
+2026-11-10 13:46:18,086 - INFO - User choice to close application.
+2026-11-10 14:16:51,239 - INFO - User choice to retrieve a joke by Keyword.
+2026-11-10 14:16:57,840 - INFO - User choice to search for 'cook'.
+2026-11-10 14:16:58,251 - INFO - Dad joke successfully retrieved for search term: 'cook'
+2026-11-10 14:17:04,205 - INFO - User chose to save joke ID: OfNmyI6Ed
+2026-11-10 14:17:04,207 - INFO - joke ID 'OfNmyI6Ed' successfully saved to 'dad-jokes'.
+2026-11-10 14:17:05,944 - INFO - Dad joke successfully retrieved for search term: 'cook'
+2026-11-10 14:17:12,173 - INFO - User choice to search for 'class'.
+2026-11-10 14:17:12,598 - INFO - Dad joke successfully retrieved for search term: 'class'
+2026-11-10 14:17:21,395 - INFO - User chose to save joke ID: usrcaMuszd
+2026-11-10 14:17:21,406 - INFO - joke ID 'usrcaMuszd' successfully saved to 'dad-jokes'.
+2026-11-10 14:17:23,137 - INFO - Dad joke successfully retrieved for search term: 'class'
+2026-11-10 14:17:26,986 - INFO - User choice to search for 'class'.
+2026-11-10 14:17:27,354 - INFO - Dad joke successfully retrieved for search term: 'class'
+2026-11-10 14:17:32,211 - INFO - User choice to use the same settings for a new joke.
+2026-11-10 14:17:32,741 - INFO - Dad joke successfully retrieved for search term: 'class'
+2026-11-10 14:17:36,531 - INFO - User returned to the previous menu.
+2026-11-10 14:17:36,899 - INFO - Dad joke successfully retrieved for search term: 'class'
+2026-11-10 14:17:40,127 - INFO - User choice to search for 'teacher'.
+2026-11-10 14:17:40,670 - INFO - Dad joke successfully retrieved for search term: 'teacher'
+2026-11-10 14:17:48,453 - INFO - User choice to use the same settings for a new joke.
+2026-11-10 14:17:48,784 - INFO - Dad joke successfully retrieved for search term: 'teacher'
+2026-11-10 14:17:53,123 - INFO - User choice to use the same settings for a new joke.
+2026-11-10 14:17:53,455 - INFO - Dad joke successfully retrieved for search term: 'teacher'
+2026-11-10 14:18:01,260 - INFO - User chose to save joke ID: TvPfV8prOuc
+2026-11-10 14:18:01,272 - INFO - joke ID 'TvPfV8prOuc' successfully saved to 'dad-jokes'.
+2026-11-10 14:18:02,703 - INFO - Dad joke successfully retrieved for search term: 'teacher'
+2026-11-10 14:18:10,260 - INFO - User choice to search for 'greek'.
+2026-11-10 14:18:10,581 - INFO - Dad joke successfully retrieved for search term: 'greek'
+2026-11-10 14:18:22,989 - INFO - User chose to save joke ID: OfNRfaaUSf
+2026-11-10 14:18:22,997 - INFO - joke ID 'OfNRfaaUSf' successfully saved to 'dad-jokes'.
+2026-11-10 14:18:25,222 - INFO - Dad joke successfully retrieved for search term: 'greek'
+2026-11-10 14:18:31,360 - INFO - User choice to search for 'belgium'.
+2026-11-10 14:18:31,698 - INFO - No results found for search term: 'belgium'
+2026-11-10 14:18:41,924 - INFO - No results found for search term: 'belgium'
+2026-11-10 14:21:03,168 - INFO - User choice to search for 'dutch'.
+2026-11-10 14:21:03,548 - INFO - No results found for search term: 'dutch'
+2026-11-10 14:21:13,824 - INFO - No results found for search term: 'dutch'
+2026-11-10 14:21:38,017 - INFO - User choice to search for 'swim'.
+2026-11-10 14:21:38,444 - INFO - Dad joke successfully retrieved for search term: 'swim'
+2026-11-10 14:21:47,123 - INFO - User chose to save joke ID: LRnGeVfiNe
+2026-11-10 14:21:47,125 - INFO - joke ID 'LRnGeVfiNe' successfully saved to 'dad-jokes'.
+2026-11-10 14:21:48,990 - INFO - Dad joke successfully retrieved for search term: 'swim'
+2026-11-10 14:21:52,499 - INFO - User returned to the main menu.
+2026-11-10 14:21:56,908 - INFO - User choice to manage favorites jokes.
+2026-11-10 14:21:59,247 - INFO - User choice to view all favorites jokes.
+2026-11-10 14:22:09,570 - INFO - User returned from favorites management.
+2026-11-10 14:22:12,164 - INFO - User choice to view dad-jokes.
+2026-11-10 14:22:20,735 - INFO - User returned from favorites management.
+2026-11-10 14:22:23,839 - INFO - User choice to view random jokes.
+2026-11-10 14:22:23,840 - INFO - Retrieved random favorite joke (ID: usrcaMuszd) from 'all categories'.
+2026-11-10 14:22:29,284 - INFO - User choice to view random jokes.
+2026-11-10 14:22:29,285 - INFO - Retrieved random favorite joke (ID: 1oGYLu4T7Ed) from 'all categories'.
+2026-11-10 17:08:45,451 - INFO - User choice to fetch a dad-jokes.
+2026-11-10 17:08:45,865 - INFO - Dad joke successfully retrieved
+2026-11-10 17:08:58,209 - INFO - User returned to the previous menu.
+2026-11-10 17:09:01,798 - INFO - User returned to the main menu.
+2026-11-10 17:09:03,722 - INFO - User choice to close application.
+2026-11-10 18:01:37,762 - INFO - User choice to manage favorites jokes.
+2026-11-10 18:01:43,115 - INFO - User choice to view all favorites jokes.
+2026-11-10 18:01:52,193 - INFO - Entire favorites.json file deleted by user.
+2026-11-10 18:01:58,247 - INFO - User choice to close application.
+2026-11-10 18:02:08,144 - INFO - User choice to retrieve a joke by category.
+2026-11-10 18:02:09,755 - INFO - User choice to fetch a spooky joke.
+2026-11-10 18:02:10,104 - INFO - Joke successfully retrieved from JokeAPI for category: 'spooky'
+2026-11-10 18:02:20,906 - INFO - User chose to save joke ID: 312
+2026-11-10 18:02:20,907 - INFO - joke ID '312' successfully saved to 'spooky'.
+2026-11-10 18:02:31,155 - INFO - User choice to fetch a pun joke.
+2026-11-10 18:02:31,421 - INFO - Joke successfully retrieved from JokeAPI for category: 'pun'
+2026-11-10 18:02:37,941 - INFO - User chose to save joke ID: 316
+2026-11-10 18:02:37,954 - INFO - joke ID '316' successfully saved to 'pun'.
+2026-11-10 18:02:45,754 - INFO - User choice to fetch a spooky joke.
+2026-11-10 18:02:46,158 - INFO - Joke successfully retrieved from JokeAPI for category: 'spooky'
+2026-11-10 18:02:57,467 - INFO - User returned to the previous menu.
+2026-11-10 18:02:59,350 - INFO - User choice to fetch a christmas joke.
+2026-11-10 18:02:59,615 - INFO - Joke successfully retrieved from JokeAPI for category: 'christmas'
+2026-11-10 18:03:05,888 - INFO - User chose to save joke ID: 240
+2026-11-10 18:03:05,897 - INFO - joke ID '240' successfully saved to 'christmas'.
+2026-11-10 18:03:09,378 - INFO - User choice to fetch a christmas joke.
+2026-11-10 18:03:09,812 - INFO - Joke successfully retrieved from JokeAPI for category: 'christmas'
+2026-11-10 18:03:15,497 - INFO - User chose to save joke ID: 247
+2026-11-10 18:03:15,505 - INFO - joke ID '247' successfully saved to 'christmas'.
+2026-11-10 18:03:26,495 - INFO - User choice to fetch a pun joke.
+2026-11-10 18:03:26,771 - INFO - Joke successfully retrieved from JokeAPI for category: 'pun'
+2026-11-10 18:03:33,362 - INFO - User chose to save joke ID: 239
+2026-11-10 18:03:33,371 - INFO - joke ID '239' successfully saved to 'pun'.
+2026-11-10 18:04:00,177 - INFO - User returned to the main menu.
+2026-11-10 18:04:02,714 - INFO - User choice to manage favorites jokes.
+2026-11-10 18:04:06,302 - INFO - User choice to view all favorites jokes.
+2026-11-10 18:04:25,985 - INFO - User returned from favorites management.
+2026-11-10 18:04:31,786 - INFO - User choice to view all favorites jokes.
+2026-11-10 18:04:48,280 - INFO - User returned from favorites management.
+2026-11-10 18:04:50,169 - INFO - User choice to view dad-jokes.
+2026-11-10 18:04:59,578 - INFO - User choice to view Pun jokes.
+2026-11-10 18:05:16,465 - INFO - Deleted favorite joke ID '239'.
+2026-11-10 18:05:26,721 - INFO - User returned from favorites management.
+2026-11-10 18:06:01,858 - INFO - User returned to the main menu.
+2026-11-10 18:06:05,241 - INFO - User choice to close application.
+2026-11-10 19:09:59,500 - INFO - User choice to retrieve a joke by category.
+2026-11-10 19:10:38,767 - INFO - User choice to fetch a christmas joke.
+2026-11-10 19:10:39,200 - INFO - Joke successfully retrieved from JokeAPI for category: 'christmas'
+2026-11-10 19:10:50,549 - INFO - User chose to save joke ID: 240
+2026-11-10 19:10:50,552 - INFO - Joke ID '240' already saved in category 'christmas'.
+2026-11-10 19:10:58,670 - INFO - User choice to fetch a dad-jokes.
+2026-11-10 19:10:59,103 - INFO - Dad joke successfully retrieved
+2026-11-10 19:11:18,889 - INFO - User chose to save joke ID: yX821Lusrrc
+2026-11-10 19:11:18,891 - INFO - joke ID 'yX821Lusrrc' successfully saved to 'dad-jokes'.
+2026-11-10 19:11:25,772 - INFO - User choice to fetch a knock-knock joke.
+2026-11-10 19:11:26,196 - ERROR - HTTP-error with the official joke API. Statuscode: 503
+2026-11-10 19:11:33,966 - INFO - User choice to fetch a spooky joke.
+2026-11-10 19:11:34,321 - INFO - Joke successfully retrieved from JokeAPI for category: 'spooky'
+2026-11-10 19:11:42,685 - INFO - User chose to save joke ID: 296
+2026-11-10 19:11:42,693 - INFO - joke ID '296' successfully saved to 'spooky'.
+2026-11-10 19:11:46,171 - INFO - User returned to the main menu.
+2026-11-10 19:11:48,737 - INFO - User choice to retrieve a joke by Keyword.
+2026-11-10 19:13:34,324 - INFO - User choice to search for 'cat'.
+2026-11-10 19:13:34,860 - INFO - Dad joke successfully retrieved for search term: 'cat'
+2026-11-10 19:13:44,818 - WARNING - Invalid input chosen in joke_menu: '\1'
+2026-11-10 19:13:56,061 - INFO - User chose to save joke ID: 1wkqrcNCljb
+2026-11-10 19:13:56,063 - INFO - joke ID '1wkqrcNCljb' successfully saved to 'dad-jokes'.
+2026-11-10 19:14:01,498 - INFO - Dad joke successfully retrieved for search term: 'cat'
+2026-11-10 19:14:03,614 - INFO - User returned to the main menu.
+2026-11-10 19:14:08,124 - INFO - User choice to manage favorites jokes.
+2026-11-10 19:14:20,745 - INFO - User choice to view all favorites jokes.
+2026-11-10 19:15:17,616 - INFO - User returned from favorites management.
+2026-11-10 19:15:22,603 - INFO - User choice to view spooky jokes.
+2026-11-10 19:15:40,026 - INFO - User returned from favorites management.
+2026-11-10 19:15:45,396 - INFO - User choice to view christmas jokes.
+2026-11-10 19:15:55,019 - INFO - User returned from favorites management.
+2026-11-10 19:15:57,575 - INFO - User choice to view dad-jokes.
+2026-11-10 19:16:07,990 - INFO - User returned from favorites management.
+2026-11-10 19:16:15,620 - INFO - User choice to view all favorites jokes.
+2026-11-10 19:18:47,302 - INFO - Entire favorites.json file deleted by user.
+2026-11-10 19:18:54,220 - INFO - User choice to manage favorites jokes.
+2026-11-10 19:18:58,473 - WARNING - The user has not saved any jokes yet.
+2026-11-10 19:19:44,859 - INFO - User choice to close application.
+2026-11-13 09:04:57,878 - INFO - User choice to retrieve a joke by category.
+2026-11-13 09:05:01,311 - INFO - User choice to fetch a general joke.
+2026-11-13 09:05:02,267 - ERROR - HTTP-error with the official joke API. Statuscode: 503
+2026-11-13 09:05:07,371 - INFO - User choice to fetch a pun joke.
+2026-11-13 09:05:07,639 - INFO - Joke successfully retrieved from JokeAPI for category: 'pun'
+2026-11-13 09:05:15,904 - INFO - User chose to save joke ID: 208
+2026-11-13 09:05:15,905 - INFO - joke ID '208' successfully saved to 'pun'.
+2026-11-13 09:05:23,573 - INFO - User choice to fetch a spooky joke.
+2026-11-13 09:05:23,830 - INFO - Joke successfully retrieved from JokeAPI for category: 'spooky'
+2026-11-13 09:05:37,614 - INFO - User choice to use the same settings for a new joke.
+2026-11-13 09:05:37,885 - INFO - Joke successfully retrieved from JokeAPI for category: 'spooky'
+2026-11-13 09:05:41,919 - INFO - User choice to use the same settings for a new joke.
+2026-11-13 09:05:42,251 - INFO - Joke successfully retrieved from JokeAPI for category: 'spooky'
+2026-11-13 09:05:55,279 - INFO - User chose to save joke ID: 296
+2026-11-13 09:05:55,290 - INFO - joke ID '296' successfully saved to 'spooky'.
+2026-11-13 09:05:58,684 - INFO - User choice to fetch a christmas joke.
+2026-11-13 09:05:58,955 - INFO - Joke successfully retrieved from JokeAPI for category: 'christmas'
+2026-11-13 09:06:09,460 - INFO - User choice to use the same settings for a new joke.
+2026-11-13 09:06:09,710 - INFO - Joke successfully retrieved from JokeAPI for category: 'christmas'
+2026-11-13 09:06:13,462 - INFO - User chose to save joke ID: 246
+2026-11-13 09:06:13,472 - INFO - joke ID '246' successfully saved to 'christmas'.
+2026-11-13 09:06:16,642 - INFO - User choice to fetch a dad-jokes.
+2026-11-13 09:06:17,038 - INFO - Dad joke successfully retrieved
+2026-11-13 09:06:22,983 - INFO - User chose to save joke ID: 3E6U8UKmbFd
+2026-11-13 09:06:22,992 - INFO - joke ID '3E6U8UKmbFd' successfully saved to 'dad-jokes'.
+2026-11-13 09:06:25,163 - INFO - User choice to fetch a dad-jokes.
+2026-11-13 09:06:25,535 - INFO - Dad joke successfully retrieved
+2026-11-13 09:06:34,274 - INFO - User chose to save joke ID: ElyXS0gFBAd
+2026-11-13 09:06:34,283 - INFO - joke ID 'ElyXS0gFBAd' successfully saved to 'dad-jokes'.
+2026-11-13 09:06:41,473 - INFO - User choice to fetch a christmas joke.
+2026-11-13 09:06:41,727 - INFO - Joke successfully retrieved from JokeAPI for category: 'christmas'
+2026-11-13 09:06:46,100 - INFO - User chose to save joke ID: 248
+2026-11-13 09:06:46,110 - INFO - joke ID '248' successfully saved to 'christmas'.
+2026-11-13 09:06:48,890 - INFO - User returned to the main menu.
+2026-11-13 09:06:51,895 - INFO - User choice to manage favorites jokes.
+2026-11-13 09:07:05,149 - INFO - User choice to view dad-jokes.
+2026-11-13 09:07:34,010 - INFO - User returned from favorites management.
+2026-11-13 09:07:37,221 - INFO - User choice to view random jokes.
+2026-11-13 09:07:37,222 - INFO - Retrieved random favorite joke (ID: 296) from 'all categories'.
+2026-11-13 09:07:53,220 - INFO - User choice to view random jokes.
+2026-11-13 09:07:53,221 - INFO - Retrieved random favorite joke (ID: 296) from 'all categories'.
+2026-11-13 09:07:57,303 - INFO - User choice to view random jokes.
+2026-11-13 09:07:57,304 - INFO - Retrieved random favorite joke (ID: 248) from 'all categories'.
+2026-11-13 09:08:05,300 - INFO - User choice to view random jokes.
+2026-11-13 09:08:05,301 - INFO - Retrieved random favorite joke (ID: ElyXS0gFBAd) from 'all categories'.
+2026-11-13 09:08:14,469 - INFO - User choice to view random jokes.
+2026-11-13 09:08:14,470 - INFO - Retrieved random favorite joke (ID: 208) from 'all categories'.
+2026-11-13 09:08:22,133 - INFO - User choice to view all favorites jokes.
+2026-11-13 09:09:18,976 - INFO - User returned from favorites management.
+2026-11-13 09:09:22,010 - INFO - User returned to the main menu.
+2026-11-13 09:09:23,672 - INFO - User choice to close application.
+2026-11-13 09:12:35,876 - INFO - User choice to manage favorites jokes.
+2026-11-13 09:12:39,004 - INFO - User choice to view all favorites jokes.
+2026-11-13 09:13:00,467 - INFO - User returned from favorites management.
+2026-11-13 09:13:02,604 - INFO - User returned to the main menu.
+2026-11-13 09:13:03,571 - INFO - User choice to close application.
+2026-11-13 09:16:22,022 - INFO - User choice to manage favorites jokes.
+2026-11-13 09:16:23,613 - INFO - User choice to view all favorites jokes.
+2026-11-13 09:17:00,107 - INFO - User returned from favorites management.
+2026-11-13 09:17:05,450 - INFO - User choice to view dad-jokes.
+2026-11-13 09:17:14,349 - INFO - User returned from favorites management.
+2026-11-13 09:17:17,246 - INFO - User choice to view random jokes.
+2026-11-13 09:17:17,247 - INFO - Retrieved random favorite joke (ID: 208) from 'all categories'.
+2026-11-13 09:17:28,404 - INFO - User returned to the main menu.
+2026-11-13 09:17:38,513 - INFO - User choice to retrieve a joke by category.
+2026-11-13 09:17:41,802 - INFO - User choice to fetch a programming joke.
+2026-11-13 09:17:42,230 - ERROR - HTTP-error with the official joke API. Statuscode: 503
+2026-11-13 09:17:58,304 - INFO - User choice to fetch a knock-knock joke.
+2026-11-13 09:17:59,165 - ERROR - HTTP-error with the official joke API. Statuscode: 503
+2026-11-13 09:18:02,594 - INFO - User choice to fetch a spooky joke.
+2026-11-13 09:18:02,863 - INFO - Joke successfully retrieved from JokeAPI for category: 'spooky'
+2026-11-13 09:18:08,763 - INFO - User chose to save joke ID: 312
+2026-11-13 09:18:08,764 - INFO - joke ID '312' successfully saved to 'spooky'.
+2026-11-13 09:18:11,602 - INFO - User choice to fetch a dad-jokes.
+2026-11-13 09:18:11,948 - INFO - Dad joke successfully retrieved
+2026-11-13 09:18:16,439 - INFO - User chose to save joke ID: d21DAXSCljb
+2026-11-13 09:18:16,448 - INFO - joke ID 'd21DAXSCljb' successfully saved to 'dad-jokes'.
+2026-11-13 09:18:18,646 - INFO - User choice to fetch a dad-jokes.
+2026-11-13 09:18:18,968 - INFO - Dad joke successfully retrieved
+2026-11-13 09:18:24,146 - INFO - User chose to save joke ID: a218pbMmOmb
+2026-11-13 09:18:24,155 - INFO - joke ID 'a218pbMmOmb' successfully saved to 'dad-jokes'.
+2026-11-13 09:18:26,564 - INFO - User choice to fetch a dad-jokes.
+2026-11-13 09:18:26,895 - INFO - Dad joke successfully retrieved
+2026-11-13 09:18:31,373 - INFO - User chose to save joke ID: FBskq4MRnrc
+2026-11-13 09:18:31,383 - INFO - joke ID 'FBskq4MRnrc' successfully saved to 'dad-jokes'.
+2026-11-13 09:18:33,239 - INFO - User choice to fetch a dad-jokes.
+2026-11-13 09:18:33,622 - INFO - Dad joke successfully retrieved
+2026-11-13 09:20:22,602 - INFO - User returned to the previous menu.
+2026-11-13 09:20:24,437 - INFO - User choice to fetch a christmas joke.
+2026-11-13 09:20:24,719 - INFO - Joke successfully retrieved from JokeAPI for category: 'christmas'
+2026-11-13 09:20:28,269 - INFO - User chose to save joke ID: 249
+2026-11-13 09:20:28,270 - INFO - joke ID '249' successfully saved to 'christmas'.
+2026-11-13 09:20:31,174 - INFO - User returned to the main menu.
+2026-11-13 09:20:33,610 - INFO - User choice to manage favorites jokes.
+2026-11-13 09:20:34,437 - INFO - User choice to view all favorites jokes.
+2026-11-13 09:20:44,402 - INFO - Entire favorites.json file deleted by user.
+2026-11-13 09:20:49,818 - INFO - User choice to close application.
+2026-11-13 09:43:11,904 - INFO - User choice to retrieve a joke by Keyword.
+2026-11-13 09:43:16,112 - INFO - User choice to search for 'cat'.
+2026-11-13 09:43:16,534 - INFO - Dad joke successfully retrieved for search term: 'cat'
+2026-11-13 09:43:23,907 - INFO - User choice to use the same settings for a new joke.
+2026-11-13 09:43:24,272 - INFO - Dad joke successfully retrieved for search term: 'cat'
+2026-11-13 09:43:38,059 - INFO - User choice to use the same settings for a new joke.
+2026-11-13 09:43:38,398 - INFO - Dad joke successfully retrieved for search term: 'cat'
+2026-11-13 09:43:44,959 - INFO - User chose to save joke ID: daaUfibh
+2026-11-13 09:43:44,960 - INFO - joke ID 'daaUfibh' successfully saved to 'dad-jokes'.
+2026-11-13 09:43:47,840 - INFO - Dad joke successfully retrieved for search term: 'cat'
+2026-11-13 09:43:51,407 - INFO - User returned to the main menu.
+2026-11-13 09:43:55,310 - INFO - User choice to close application.
+2026-11-13 09:48:01,170 - INFO - User choice to retrieve a joke by category.
+2026-11-13 09:48:02,330 - INFO - User choice to fetch a general joke.
+2026-11-13 09:48:02,812 - ERROR - HTTP-error with the official joke API. Statuscode: 503
+2026-11-13 09:48:04,625 - INFO - User choice to fetch a dad-jokes.
+2026-11-13 09:48:04,959 - INFO - Dad joke successfully retrieved
+2026-11-13 09:48:08,511 - INFO - User chose to save joke ID: 5oWLeFdxkjb
+2026-11-13 09:48:08,512 - INFO - joke ID '5oWLeFdxkjb' successfully saved to 'dad-jokes'.
+2026-11-13 09:48:11,819 - INFO - User choice to fetch a spooky joke.
+2026-11-13 09:48:12,114 - INFO - Joke successfully retrieved from JokeAPI for category: 'spooky'
+2026-11-13 09:48:14,677 - INFO - User chose to save joke ID: 299
+2026-11-13 09:48:14,686 - INFO - joke ID '299' successfully saved to 'spooky'.
+2026-11-13 09:48:17,331 - INFO - User returned to the main menu.
+2026-11-13 09:48:19,213 - INFO - User choice to retrieve a joke by Keyword.
+2026-11-13 09:48:22,149 - INFO - User choice to search for 'dog'.
+2026-11-13 09:48:22,558 - INFO - Dad joke successfully retrieved for search term: 'dog'
+2026-11-13 09:48:26,931 - INFO - User chose to save joke ID: EBQfiyXD5ob
+2026-11-13 09:48:26,939 - INFO - joke ID 'EBQfiyXD5ob' successfully saved to 'dad-jokes'.
+2026-11-13 09:48:28,215 - INFO - Dad joke successfully retrieved for search term: 'dog'
+2026-11-13 09:48:31,550 - INFO - User returned to the main menu.
+2026-11-13 09:48:33,233 - INFO - User choice to close application.
+2026-11-13 09:54:14,627 - INFO - User choice to manage favorites jokes.
+2026-11-13 09:54:19,459 - INFO - User choice to view spooky jokes.
+2026-11-13 09:54:23,481 - INFO - User returned from favorites management.
+2026-11-13 09:54:26,520 - INFO - User choice to view christmas jokes.
+2026-11-13 09:54:30,987 - INFO - User returned to the main menu.
+2026-11-13 09:54:33,091 - INFO - User choice to retrieve a joke by category.
+2026-11-13 09:54:35,211 - INFO - User choice to fetch a christmas joke.
+2026-11-13 09:54:35,553 - INFO - Joke successfully retrieved from JokeAPI for category: 'christmas'
+2026-11-13 09:54:36,942 - INFO - User chose to save joke ID: 246
+2026-11-13 09:54:36,944 - INFO - joke ID '246' successfully saved to 'christmas'.
+2026-11-13 09:54:40,305 - INFO - User choice to fetch a christmas joke.
+2026-11-13 09:54:40,557 - INFO - Joke successfully retrieved from JokeAPI for category: 'christmas'
+2026-11-13 09:54:41,890 - INFO - User chose to save joke ID: 249
+2026-11-13 09:54:41,899 - INFO - joke ID '249' successfully saved to 'christmas'.
+2026-11-13 09:54:43,963 - INFO - User choice to fetch a christmas joke.
+2026-11-13 09:54:44,211 - INFO - Joke successfully retrieved from JokeAPI for category: 'christmas'
+2026-11-13 09:54:47,990 - INFO - User chose to save joke ID: 245
+2026-11-13 09:54:48,008 - INFO - joke ID '245' successfully saved to 'christmas'.
+2026-11-13 09:54:50,307 - INFO - User choice to fetch a christmas joke.
+2026-11-13 09:54:50,579 - INFO - Joke successfully retrieved from JokeAPI for category: 'christmas'
+2026-11-13 09:54:54,351 - INFO - User chose to save joke ID: 250
+2026-11-13 09:54:54,359 - INFO - joke ID '250' successfully saved to 'christmas'.
+2026-11-13 09:54:55,742 - INFO - User choice to fetch a christmas joke.
+2026-11-13 09:54:56,020 - INFO - Joke successfully retrieved from JokeAPI for category: 'christmas'
+2026-11-13 09:54:57,452 - INFO - User chose to save joke ID: 241
+2026-11-13 09:54:57,461 - INFO - joke ID '241' successfully saved to 'christmas'.
+2026-11-13 09:55:00,170 - INFO - User returned to the main menu.
+2026-11-13 09:55:03,129 - INFO - User choice to manage favorites jokes.
+2026-11-13 09:55:06,716 - INFO - User choice to view christmas jokes.
+2026-11-13 09:55:13,856 - INFO - Deleted favorite joke ID '245'.
+2026-11-13 09:56:06,206 - INFO - Cleared all jokes in category 'christmas'.
+2026-11-13 09:56:09,908 - INFO - User choice to view all favorites jokes.
+2026-11-13 09:56:27,837 - INFO - User returned from favorites management.
+2026-11-13 09:56:30,452 - INFO - User choice to view spooky jokes.
+2026-11-13 09:56:35,706 - INFO - User returned from favorites management.
+2026-11-13 09:56:39,236 - INFO - User choice to view spooky jokes.
+2026-11-13 09:56:43,344 - INFO - Deleted favorite joke ID '299'.
+2026-11-13 09:56:49,528 - INFO - User choice to view dad-jokes.
+2026-11-13 09:56:58,653 - INFO - Cleared all jokes in category 'dad-jokes'.
+2026-11-13 09:57:08,735 - INFO - User returned to the main menu.
+2026-11-13 09:57:11,005 - INFO - User choice to close application.
+2026-11-13 10:02:08,198 - INFO - User choice to manage favorites jokes.
+2026-11-13 10:02:13,459 - INFO - User choice to view all favorites jokes.
+2026-11-13 10:07:25,513 - INFO - User returned to the main menu.
+2026-11-13 10:07:26,715 - INFO - User choice to close application.
+2026-11-13 15:19:01,233 - INFO - User choice to retrieve a joke by Keyword.
+2026-11-13 15:19:18,278 - INFO - User choice to search for 'daughter joke'.
+2026-11-13 15:19:18,289 - ERROR - Network error while retrieving search term'daughter joke': HTTPSConnectionPool(host='icanhazdadjoke.com', port=443): Max retries exceeded with url: /search?term=daughter+joke (Caused by NameResolutionError("HTTPSConnection(host='icanhazdadjoke.com', port=443): Failed to resolve 'icanhazdadjoke.com' ([Errno 11001] getaddrinfo failed)"))
+2026-11-13 15:19:31,692 - ERROR - Network error while retrieving search term'daughter joke': HTTPSConnectionPool(host='icanhazdadjoke.com', port=443): Max retries exceeded with url: /search?term=daughter+joke (Caused by NameResolutionError("HTTPSConnection(host='icanhazdadjoke.com', port=443): Failed to resolve 'icanhazdadjoke.com' ([Errno 11001] getaddrinfo failed)"))
+2026-11-13 15:19:35,720 - INFO - User choice to search for 'daughter'.
+2026-11-13 15:19:35,723 - ERROR - Network error while retrieving search term'daughter': HTTPSConnectionPool(host='icanhazdadjoke.com', port=443): Max retries exceeded with url: /search?term=daughter (Caused by NameResolutionError("HTTPSConnection(host='icanhazdadjoke.com', port=443): Failed to resolve 'icanhazdadjoke.com' ([Errno 11001] getaddrinfo failed)"))
+2026-11-13 15:19:38,414 - ERROR - Network error while retrieving search term'daughter': HTTPSConnectionPool(host='icanhazdadjoke.com', port=443): Max retries exceeded with url: /search?term=daughter (Caused by NameResolutionError("HTTPSConnection(host='icanhazdadjoke.com', port=443): Failed to resolve 'icanhazdadjoke.com' ([Errno 11001] getaddrinfo failed)"))
+2026-11-13 15:19:41,163 - INFO - User choice to search for 'dad'.
+2026-11-13 15:19:41,166 - ERROR - Network error while retrieving search term'dad': HTTPSConnectionPool(host='icanhazdadjoke.com', port=443): Max retries exceeded with url: /search?term=dad (Caused by NameResolutionError("HTTPSConnection(host='icanhazdadjoke.com', port=443): Failed to resolve 'icanhazdadjoke.com' ([Errno 11001] getaddrinfo failed)"))
+2026-11-13 15:19:44,727 - ERROR - Network error while retrieving search term'dad': HTTPSConnectionPool(host='icanhazdadjoke.com', port=443): Max retries exceeded with url: /search?term=dad (Caused by NameResolutionError("HTTPSConnection(host='icanhazdadjoke.com', port=443): Failed to resolve 'icanhazdadjoke.com' ([Errno 11001] getaddrinfo failed)"))
+2026-11-13 15:20:48,336 - INFO - User choice to search for 'dad'.
+2026-11-13 15:20:48,890 - INFO - Dad joke successfully retrieved for search term: 'dad'
+2026-11-13 15:21:04,549 - INFO - User chose to save joke ID: 82TnORSK6wc
+2026-11-13 15:21:04,551 - INFO - joke ID '82TnORSK6wc' successfully saved to 'dad-jokes'.
+2026-11-13 15:21:10,566 - INFO - Dad joke successfully retrieved for search term: 'dad'
+2026-11-13 15:21:17,416 - INFO - User choice to search for 'daughter'.
+2026-11-13 15:21:17,820 - INFO - Dad joke successfully retrieved for search term: 'daughter'
+2026-11-13 15:21:27,817 - INFO - User choice to use the same settings for a new joke.
+2026-11-13 15:21:28,277 - INFO - Dad joke successfully retrieved for search term: 'daughter'
+2026-11-13 15:21:40,423 - INFO - User returned to the previous menu.
+2026-11-13 15:21:40,900 - INFO - Dad joke successfully retrieved for search term: 'daughter'
+2026-11-13 15:21:46,776 - INFO - User choice to search for 'wife'.
+2026-11-13 15:21:47,249 - INFO - Dad joke successfully retrieved for search term: 'wife'
+2026-11-13 15:22:01,604 - INFO - User choice to use the same settings for a new joke.
+2026-11-13 15:22:02,098 - INFO - Dad joke successfully retrieved for search term: 'wife'
+2026-11-13 15:22:14,026 - INFO - User choice to use the same settings for a new joke.
+2026-11-13 15:22:14,488 - INFO - Dad joke successfully retrieved for search term: 'wife'
+2026-11-13 15:22:45,559 - INFO - User choice to use the same settings for a new joke.
+2026-11-13 15:22:46,028 - INFO - Dad joke successfully retrieved for search term: 'wife'
+2026-11-13 15:22:58,098 - INFO - User chose to save joke ID: qjyszskjNCd
+2026-11-13 15:22:58,099 - INFO - joke ID 'qjyszskjNCd' successfully saved to 'dad-jokes'.
+2026-11-13 15:23:03,332 - INFO - Dad joke successfully retrieved for search term: 'wife'
+2026-11-13 15:23:10,272 - INFO - User returned to the main menu.
+2026-11-13 15:23:17,432 - INFO - User choice to retrieve a joke by category.
+2026-11-13 15:23:24,982 - INFO - User choice to fetch a pun joke.
+2026-11-13 15:23:25,360 - INFO - Joke successfully retrieved from JokeAPI for category: 'pun'
+2026-11-13 15:23:32,605 - INFO - User choice to use the same settings for a new joke.
+2026-11-13 15:23:32,916 - INFO - Joke successfully retrieved from JokeAPI for category: 'pun'
+2026-11-13 15:23:44,704 - INFO - User choice to use the same settings for a new joke.
+2026-11-13 15:23:45,022 - INFO - Joke successfully retrieved from JokeAPI for category: 'pun'
+2026-11-13 15:23:55,330 - WARNING - Invalid input chosen in joke_menu: 'main'
+2026-11-13 15:24:06,998 - WARNING - Invalid input chosen in joke_menu: 'main'
+2026-11-13 15:24:32,270 - INFO - User returned to the previous menu.
+2026-11-13 15:24:40,804 - INFO - User choice to fetch a spooky joke.
+2026-11-13 15:24:41,082 - INFO - Joke successfully retrieved from JokeAPI for category: 'spooky'
+2026-11-13 15:24:47,383 - INFO - User choice to use the same settings for a new joke.
+2026-11-13 15:24:47,654 - INFO - Joke successfully retrieved from JokeAPI for category: 'spooky'
+2026-11-13 15:24:58,246 - INFO - User returned to the previous menu.
+2026-11-13 15:25:04,675 - INFO - User choice to fetch a programming joke.
+2026-11-13 15:25:05,120 - ERROR - HTTP-error with the official joke API. Statuscode: 503
+2026-11-13 15:25:35,079 - INFO - User choice to fetch a spooky joke.
+2026-11-13 15:25:35,418 - INFO - Joke successfully retrieved from JokeAPI for category: 'spooky'
+2026-11-13 15:25:40,994 - INFO - User choice to use the same settings for a new joke.
+2026-11-13 15:25:41,285 - INFO - Joke successfully retrieved from JokeAPI for category: 'spooky'
+2026-11-13 15:25:47,684 - INFO - User choice to use the same settings for a new joke.
+2026-11-13 15:25:47,973 - INFO - Joke successfully retrieved from JokeAPI for category: 'spooky'
+2026-11-13 15:25:58,249 - INFO - User returned to the previous menu.
+2026-11-13 15:26:02,396 - INFO - User choice to fetch a general joke.
+2026-11-13 15:26:02,871 - ERROR - HTTP-error with the official joke API. Statuscode: 503
+2026-11-13 15:26:11,592 - INFO - User choice to fetch a knock-knock joke.
+2026-11-13 15:26:12,091 - ERROR - HTTP-error with the official joke API. Statuscode: 503
+2026-11-13 15:26:18,589 - INFO - User choice to fetch a dad-jokes.
+2026-11-13 15:26:18,971 - INFO - Dad joke successfully retrieved
+2026-11-13 15:26:41,316 - INFO - User returned to the previous menu.
+2026-11-13 15:26:45,468 - INFO - User returned to the main menu.
+2026-11-13 15:26:51,677 - INFO - User choice to manage favorites jokes.
+2026-11-13 15:26:55,952 - INFO - User choice to view dad-jokes.
+2026-11-13 15:27:17,745 - INFO - Deleted favorite joke ID '82TnORSK6wc'.
+2026-11-13 15:27:56,294 - INFO - Cleared all jokes in category 'dad-jokes'.
+2026-11-13 15:28:02,937 - INFO - User choice to view random jokes.
+2026-11-13 15:28:18,302 - INFO - User choice to view all favorites jokes.
+2026-11-13 15:28:31,117 - INFO - User returned to the main menu.
+2026-11-13 15:28:34,801 - INFO - User choice to retrieve a joke by category.
+2026-11-13 15:28:46,151 - INFO - User choice to fetch a pun joke.
+2026-11-13 15:28:46,510 - INFO - Joke successfully retrieved from JokeAPI for category: 'pun'
+2026-11-13 15:28:53,719 - INFO - User chose to save joke ID: 201
+2026-11-13 15:28:53,721 - INFO - joke ID '201' successfully saved to 'pun'.
+2026-11-13 15:28:58,460 - INFO - User choice to fetch a pun joke.
+2026-11-13 15:28:58,901 - INFO - Joke successfully retrieved from JokeAPI for category: 'pun'
+2026-11-13 15:29:05,302 - INFO - User chose to save joke ID: 190
+2026-11-13 15:29:05,313 - INFO - joke ID '190' successfully saved to 'pun'.
+2026-11-13 15:29:12,756 - INFO - User choice to fetch a pun joke.
+2026-11-13 15:29:13,013 - INFO - Joke successfully retrieved from JokeAPI for category: 'pun'
+2026-11-13 15:29:20,699 - INFO - User chose to save joke ID: 204
+2026-11-13 15:29:20,708 - INFO - joke ID '204' successfully saved to 'pun'.
+2026-11-13 15:29:36,798 - INFO - User returned to the main menu.
+2026-11-13 15:29:42,856 - INFO - User choice to manage favorites jokes.
+2026-11-13 15:29:51,357 - WARNING - Invalid input chosen in favorites_menu: 'banana'
+2026-11-13 15:29:58,253 - WARNING - Invalid input chosen in favorites_menu: '11'
+2026-11-13 15:30:17,952 - INFO - User choice to view Pun jokes.
+2026-11-13 15:30:25,676 - INFO - User returned from favorites management.
+2026-11-13 15:30:28,636 - INFO - User choice to view programming jokes.
+2026-11-13 15:30:38,895 - INFO - User returned to the main menu.
+2026-11-13 15:30:41,551 - INFO - User choice to retrieve a joke by category.
+2026-11-13 15:30:44,600 - INFO - User choice to fetch a programming joke.
+2026-11-13 15:30:45,569 - ERROR - HTTP-error with the official joke API. Statuscode: 503
+2026-11-13 15:30:52,262 - INFO - User choice to fetch a pun joke.
+2026-11-13 15:30:52,582 - INFO - Joke successfully retrieved from JokeAPI for category: 'pun'
+2026-11-13 15:31:04,901 - INFO - User chose to save joke ID: 230
+2026-11-13 15:31:04,902 - INFO - joke ID '230' successfully saved to 'pun'.
+2026-11-13 15:31:15,177 - WARNING - Invalid input chosen in category_menu: 'night'
+2026-11-13 15:31:52,937 - INFO - User choice to fetch a dad-jokes.
+2026-11-13 15:31:53,462 - INFO - Dad joke successfully retrieved
+2026-11-13 15:32:00,250 - INFO - User chose to save joke ID: xXgyXvXgFlb
+2026-11-13 15:32:00,252 - INFO - joke ID 'xXgyXvXgFlb' successfully saved to 'dad-jokes'.
+2026-11-13 15:32:06,374 - INFO - User choice to fetch a dad-jokes.
+2026-11-13 15:32:06,876 - INFO - Dad joke successfully retrieved
+2026-11-13 15:32:13,589 - INFO - User chose to save joke ID: 6hqHJmyPmyd
+2026-11-13 15:32:13,600 - INFO - joke ID '6hqHJmyPmyd' successfully saved to 'dad-jokes'.
+2026-11-13 15:32:19,223 - INFO - User choice to fetch a spooky joke.
+2026-11-13 15:32:19,549 - INFO - Joke successfully retrieved from JokeAPI for category: 'spooky'
+2026-11-13 15:32:32,799 - INFO - User choice to use the same settings for a new joke.
+2026-11-13 15:32:33,139 - INFO - Joke successfully retrieved from JokeAPI for category: 'spooky'
+2026-11-13 15:32:39,383 - INFO - User chose to save joke ID: 314
+2026-11-13 15:32:39,395 - INFO - joke ID '314' successfully saved to 'spooky'.
+2026-11-13 15:32:45,653 - INFO - User choice to fetch a general joke.
+2026-11-13 15:32:46,094 - ERROR - HTTP-error with the official joke API. Statuscode: 503
+2026-11-13 15:32:54,550 - INFO - User choice to fetch a christmas joke.
+2026-11-13 15:32:54,915 - INFO - Joke successfully retrieved from JokeAPI for category: 'christmas'
+2026-11-13 15:33:01,254 - INFO - User chose to save joke ID: 244
+2026-11-13 15:33:01,263 - INFO - joke ID '244' successfully saved to 'christmas'.
+2026-11-13 15:33:08,481 - INFO - User choice to fetch a pun joke.
+2026-11-13 15:33:08,829 - INFO - Joke successfully retrieved from JokeAPI for category: 'pun'
+2026-11-13 15:33:14,446 - INFO - User chose to save joke ID: 61
+2026-11-13 15:33:14,456 - INFO - joke ID '61' successfully saved to 'pun'.
+2026-11-13 15:33:42,698 - WARNING - Invalid input chosen in category_menu: 'stupid'
+2026-11-13 15:33:51,714 - INFO - User choice to fetch a dad-jokes.
+2026-11-13 15:33:52,142 - INFO - Dad joke successfully retrieved
+2026-11-13 15:33:59,473 - INFO - User choice to use the same settings for a new joke.
+2026-11-13 15:33:59,925 - INFO - Dad joke successfully retrieved
+2026-11-13 15:34:08,009 - WARNING - Invalid input chosen in joke_menu: 'mistake'
+2026-11-13 15:34:13,201 - WARNING - Invalid input chosen in joke_menu: '7'
+2026-11-13 15:34:25,015 - INFO - User returned to the previous menu.
+2026-11-13 15:34:27,166 - INFO - User returned to the main menu.
+2026-11-13 15:34:29,192 - INFO - User choice to manage favorites jokes.
+2026-11-13 15:34:31,729 - INFO - User choice to view all favorites jokes.
+2026-11-13 15:34:51,060 - INFO - Entire favorites.json file deleted by user.
+2026-11-13 15:34:59,207 - INFO - User choice to manage favorites jokes.
+2026-11-13 15:35:05,140 - WARNING - The user has not saved any jokes yet.
+2026-11-13 15:35:07,545 - INFO - User choice to close application.
+2026-11-13 15:44:45,426 - INFO - User choice to retrieve a joke by category.
+2026-11-13 15:44:47,650 - WARNING - Invalid input chosen in category_menu: '9'
+2026-11-13 15:44:57,013 - INFO - User choice to fetch a dad-jokes.
+2026-11-13 15:44:57,444 - INFO - Dad joke successfully retrieved
+2026-11-13 15:45:06,348 - INFO - User chose to save joke ID: vXgNZ0wcxAd
+2026-11-13 15:45:06,350 - INFO - joke ID 'vXgNZ0wcxAd' successfully saved to 'dad-jokes'.
+2026-11-13 15:51:15,343 - INFO - User returned to the main menu.
+2026-11-13 15:51:18,192 - INFO - User choice to close application.
+2026-11-13 15:55:42,558 - INFO - User choice to manage favorites jokes.
+2026-11-13 15:55:45,666 - INFO - User choice to view all favorites jokes.
+2026-11-13 15:56:03,249 - INFO - Entire favorites.json file deleted by user.
+2026-11-13 15:56:08,787 - INFO - User choice to close application.
+2026-11-13 15:56:18,792 - INFO - User choice to retrieve a joke by category.
+2026-11-13 15:56:23,125 - WARNING - Invalid input chosen in category_menu: '9'
+2026-11-13 15:56:32,241 - INFO - User returned to the main menu.
+2026-11-13 15:56:32,343 - WARNING - Invalid input chosen in main_menu: ''
+2026-11-13 15:56:37,005 - INFO - User choice to close application.
+2026-11-14 17:14:36,401 - INFO - User choice to retrieve a joke by category.
+2026-11-14 17:14:38,493 - INFO - User choice to fetch a general joke.
+2026-11-14 17:14:39,419 - ERROR - HTTP-error with the official joke API. Statuscode: 503
+2026-11-14 17:14:44,107 - INFO - User returned to the main menu.
+2026-11-14 17:14:45,916 - INFO - User choice to close application.
+2026-11-15 08:34:22,988 - INFO - User choice to retrieve a joke by category.
+2026-11-15 08:34:24,245 - INFO - User choice to fetch a dad-jokes.
+2026-11-15 08:34:24,714 - INFO - Dad joke successfully retrieved
+2026-11-15 08:34:37,145 - INFO - User chose to save joke ID: ElbaF6wHlyd
+2026-11-15 08:34:37,147 - INFO - joke ID 'ElbaF6wHlyd' successfully saved to 'dad-jokes'.
+2026-11-15 08:34:38,592 - INFO - User choice to fetch a dad-jokes.
+2026-11-15 08:34:39,038 - INFO - Dad joke successfully retrieved
+2026-11-15 08:34:45,732 - INFO - User choice to use the same settings for a new joke.
+2026-11-15 08:34:46,103 - INFO - Dad joke successfully retrieved
+2026-11-15 08:34:53,803 - INFO - User chose to save joke ID: ap4orcpGtrc
+2026-11-15 08:34:53,818 - INFO - joke ID 'ap4orcpGtrc' successfully saved to 'dad-jokes'.
+2026-11-15 08:34:55,661 - INFO - User choice to fetch a dad-jokes.
+2026-11-15 08:34:56,035 - INFO - Dad joke successfully retrieved
+2026-11-15 08:35:01,206 - INFO - User chose to save joke ID: WgV0T0wk3ob
+2026-11-15 08:35:01,219 - INFO - joke ID 'WgV0T0wk3ob' successfully saved to 'dad-jokes'.
+2026-11-15 08:35:02,758 - INFO - User choice to fetch a dad-jokes.
+2026-11-15 08:35:03,203 - INFO - Dad joke successfully retrieved
+2026-11-15 08:35:09,313 - INFO - User chose to save joke ID: R7UfaahVfFd
+2026-11-15 08:35:09,326 - INFO - joke ID 'R7UfaahVfFd' successfully saved to 'dad-jokes'.
+2026-11-15 08:35:11,444 - INFO - User choice to fetch a dad-jokes.
+2026-11-15 08:35:11,805 - INFO - Dad joke successfully retrieved
+2026-11-15 08:35:18,342 - INFO - User chose to save joke ID: mGtHtcUfqjb
+2026-11-15 08:35:18,351 - INFO - joke ID 'mGtHtcUfqjb' successfully saved to 'dad-jokes'.
+2026-11-15 08:35:21,012 - INFO - User choice to fetch a general joke.
+2026-11-15 08:35:21,530 - ERROR - HTTP-error with the official joke API. Statuscode: 503
+2026-11-15 08:35:24,986 - INFO - User choice to fetch a pun joke.
+2026-11-15 08:35:25,307 - INFO - Joke successfully retrieved from JokeAPI for category: 'pun'
+2026-11-15 08:35:38,841 - INFO - User chose to save joke ID: 191
+2026-11-15 08:35:38,851 - INFO - joke ID '191' successfully saved to 'pun'.
+2026-11-15 08:35:40,758 - INFO - User choice to fetch a pun joke.
+2026-11-15 08:35:41,020 - INFO - Joke successfully retrieved from JokeAPI for category: 'pun'
+2026-11-15 08:35:47,180 - INFO - User choice to use the same settings for a new joke.
+2026-11-15 08:35:47,437 - INFO - Joke successfully retrieved from JokeAPI for category: 'pun'
+2026-11-15 08:35:58,347 - INFO - User choice to use the same settings for a new joke.
+2026-11-15 08:35:58,595 - INFO - Joke successfully retrieved from JokeAPI for category: 'pun'
+2026-11-15 08:36:05,394 - INFO - User chose to save joke ID: 59
+2026-11-15 08:36:05,409 - INFO - joke ID '59' successfully saved to 'pun'.
+2026-11-15 08:36:08,247 - INFO - User choice to fetch a general joke.
+2026-11-15 08:36:08,734 - ERROR - HTTP-error with the official joke API. Statuscode: 503
+2026-11-15 08:36:17,666 - INFO - User choice to fetch a pun joke.
+2026-11-15 08:36:17,931 - INFO - Joke successfully retrieved from JokeAPI for category: 'pun'
+2026-11-15 08:36:35,862 - INFO - User chose to save joke ID: 203
+2026-11-15 08:36:35,864 - INFO - joke ID '203' successfully saved to 'pun'.
+2026-11-15 08:36:38,529 - INFO - User choice to fetch a pun joke.
+2026-11-15 08:36:38,799 - INFO - Joke successfully retrieved from JokeAPI for category: 'pun'
+2026-11-15 08:36:46,620 - INFO - User chose to save joke ID: 214
+2026-11-15 08:36:46,632 - INFO - joke ID '214' successfully saved to 'pun'.
+2026-11-15 08:36:49,742 - INFO - User choice to fetch a spooky joke.
+2026-11-15 08:36:50,002 - INFO - Joke successfully retrieved from JokeAPI for category: 'spooky'
+2026-11-15 08:36:55,660 - INFO - User choice to use the same settings for a new joke.
+2026-11-15 08:36:55,941 - INFO - Joke successfully retrieved from JokeAPI for category: 'spooky'
+2026-11-15 08:37:00,702 - INFO - User choice to use the same settings for a new joke.
+2026-11-15 08:37:00,970 - INFO - Joke successfully retrieved from JokeAPI for category: 'spooky'
+2026-11-15 08:37:04,268 - INFO - User chose to save joke ID: 295
+2026-11-15 08:37:04,278 - INFO - joke ID '295' successfully saved to 'spooky'.
+2026-11-15 08:37:06,946 - INFO - User choice to fetch a spooky joke.
+2026-11-15 08:37:07,209 - INFO - Joke successfully retrieved from JokeAPI for category: 'spooky'
+2026-11-15 08:37:12,251 - INFO - User chose to save joke ID: 312
+2026-11-15 08:37:12,260 - INFO - joke ID '312' successfully saved to 'spooky'.
+2026-11-15 08:37:18,458 - INFO - User choice to fetch a spooky joke.
+2026-11-15 08:37:18,734 - INFO - Joke successfully retrieved from JokeAPI for category: 'spooky'
+2026-11-15 08:37:59,515 - INFO - User chose to save joke ID: 298
+2026-11-15 08:37:59,518 - INFO - joke ID '298' successfully saved to 'spooky'.
+2026-11-15 08:38:02,404 - INFO - User choice to fetch a spooky joke.
+2026-11-15 08:38:02,683 - INFO - Joke successfully retrieved from JokeAPI for category: 'spooky'
+2026-11-15 08:38:06,324 - INFO - User chose to save joke ID: 312
+2026-11-15 08:38:06,334 - INFO - Joke ID '312' already saved in category 'spooky'.
+2026-11-15 08:38:14,593 - INFO - User choice to fetch a christmas joke.
+2026-11-15 08:38:14,853 - INFO - Joke successfully retrieved from JokeAPI for category: 'christmas'
+2026-11-15 08:38:22,744 - INFO - User chose to save joke ID: 241
+2026-11-15 08:38:22,746 - INFO - joke ID '241' successfully saved to 'christmas'.
+2026-11-15 08:38:25,846 - INFO - User choice to fetch a christmas joke.
+2026-11-15 08:38:26,091 - INFO - Joke successfully retrieved from JokeAPI for category: 'christmas'
+2026-11-15 08:38:31,881 - INFO - User chose to save joke ID: 243
+2026-11-15 08:38:31,890 - INFO - joke ID '243' successfully saved to 'christmas'.
+2026-11-15 08:38:34,323 - INFO - User choice to fetch a christmas joke.
+2026-11-15 08:38:34,577 - INFO - Joke successfully retrieved from JokeAPI for category: 'christmas'
+2026-11-15 08:38:39,164 - INFO - User chose to save joke ID: 246
+2026-11-15 08:38:39,175 - INFO - joke ID '246' successfully saved to 'christmas'.
+2026-11-15 08:38:43,981 - INFO - User returned to the main menu.
+2026-11-15 08:38:46,323 - INFO - User choice to manage favorites jokes.
+2026-11-15 08:38:48,663 - INFO - User choice to view all favorites jokes.
+2026-11-15 08:39:03,244 - INFO - User returned from favorites management.
+2026-11-15 08:39:05,345 - INFO - User returned to the main menu.
+2026-11-15 08:39:07,489 - INFO - User choice to close application.
+2026-11-15 11:07:09,675 - INFO - User choice to retrieve a joke by category.
+2026-11-15 11:07:11,149 - INFO - User choice to fetch a dad-jokes.
+2026-11-15 11:07:11,541 - INFO - Dad joke successfully retrieved
+2026-11-15 11:07:18,989 - INFO - User chose to save joke ID: c2TSfxXgqrc
+2026-11-15 11:07:19,000 - INFO - joke ID 'c2TSfxXgqrc' successfully saved to 'dad-jokes'.
+2026-11-15 11:07:27,567 - INFO - User choice to fetch a christmas joke.
+2026-11-15 11:07:27,908 - INFO - Joke successfully retrieved from JokeAPI for category: 'christmas'
+2026-11-15 11:07:32,678 - INFO - User chose to save joke ID: 251
+2026-11-15 11:07:32,688 - INFO - joke ID '251' successfully saved to 'christmas'.
+2026-11-15 11:09:00,244 - INFO - User choice to retrieve a joke by category.
+2026-11-15 11:09:02,388 - INFO - User choice to fetch a dad-jokes.
+2026-11-15 11:09:02,777 - INFO - Dad joke successfully retrieved
+2026-11-15 11:09:07,575 - INFO - User chose to save joke ID: AsHQSSKeapb
+2026-11-15 11:09:07,577 - INFO - joke ID 'AsHQSSKeapb' successfully saved to 'dad-jokes'.
+2026-11-15 11:09:20,016 - INFO - User choice to fetch a christmas joke.
+2026-11-15 11:09:20,302 - INFO - Joke successfully retrieved from JokeAPI for category: 'christmas'
+2026-11-15 11:09:23,976 - INFO - User chose to save joke ID: 247
+2026-11-15 11:09:23,987 - INFO - joke ID '247' successfully saved to 'christmas'.
+2026-11-15 11:09:29,763 - INFO - User returned to the main menu.
+2026-11-15 11:12:22,653 - INFO - User choice to retrieve a joke by category.
+2026-11-15 11:12:24,462 - INFO - User choice to fetch a dad-jokes.
+2026-11-15 11:12:24,850 - INFO - Dad joke successfully retrieved
+2026-11-15 11:12:29,329 - INFO - User chose to save joke ID: 5TS7pbxcpb
+2026-11-15 11:12:29,331 - INFO - joke ID '5TS7pbxcpb' successfully saved to 'dad-jokes'.
+2026-11-15 11:12:34,256 - INFO - User choice to fetch a spooky joke.
+2026-11-15 11:12:34,538 - INFO - Joke successfully retrieved from JokeAPI for category: 'spooky'
+2026-11-15 11:12:38,259 - INFO - User chose to save joke ID: 295
+2026-11-15 11:12:38,267 - INFO - Joke ID '295' already saved in category 'spooky'.
+2026-11-15 11:12:41,865 - INFO - User returned to the main menu.
+2026-11-15 11:12:49,959 - INFO - User choice to retrieve a joke by Keyword.
+2026-11-15 11:12:55,148 - INFO - User choice to search for 'cat'.
+2026-11-15 11:12:55,730 - INFO - Dad joke successfully retrieved for search term: 'cat'
+2026-11-15 11:13:08,624 - INFO - User choice to use the same settings for a new joke.
+2026-11-15 11:13:08,993 - INFO - Dad joke successfully retrieved for search term: 'cat'
+2026-11-15 11:13:18,207 - INFO - User choice to use the same settings for a new joke.
+2026-11-15 11:13:18,552 - INFO - Dad joke successfully retrieved for search term: 'cat'
+2026-11-15 11:13:23,358 - INFO - User returned to the previous menu.
+2026-11-15 11:13:23,707 - INFO - Dad joke successfully retrieved for search term: 'cat'
+2026-11-15 11:13:29,741 - INFO - User returned to the main menu.
+2026-11-15 11:13:35,199 - INFO - User choice to manage favorites jokes.
+2026-11-15 11:13:40,223 - INFO - User choice to view dad-jokes.
+2026-11-15 11:13:53,837 - INFO - Deleted favorite joke ID '5TS7pbxcpb'.
+2026-11-15 11:13:58,510 - INFO - User returned from favorites management.
+2026-11-15 11:14:04,433 - INFO - User choice to view all favorites jokes.
+2026-11-15 11:14:14,890 - INFO - Entire favorites.json file deleted by user.
+2026-11-15 11:14:25,522 - INFO - User choice to close application.
+2026-11-15 11:28:29,934 - INFO - User choice to retrieve a joke by category.
+2026-11-15 11:28:33,380 - INFO - User choice to fetch a dad-jokes.
+2026-11-15 11:28:33,775 - INFO - Dad joke successfully retrieved
+2026-11-15 11:28:41,669 - INFO - User chose to save joke ID: XgVnOK6USnb
+2026-11-15 11:28:41,671 - INFO - joke ID 'XgVnOK6USnb' successfully saved to 'dad-jokes'.
+2026-11-15 11:28:48,162 - INFO - User choice to fetch a christmas joke.
+2026-11-15 11:28:48,471 - INFO - Joke successfully retrieved from JokeAPI for category: 'christmas'
+2026-11-15 11:28:50,774 - INFO - User chose to save joke ID: 249
+2026-11-15 11:28:50,782 - INFO - joke ID '249' successfully saved to 'christmas'.
+2026-11-15 11:28:55,655 - INFO - User returned to the main menu.
+2026-11-15 11:29:04,424 - INFO - User choice to retrieve a joke by Keyword.
+2026-11-15 11:29:09,330 - INFO - User choice to search for 'cat'.
+2026-11-15 11:29:09,670 - INFO - Dad joke successfully retrieved for search term: 'cat'
+2026-11-15 11:29:18,393 - INFO - User choice to use the same settings for a new joke.
+2026-11-15 11:29:18,746 - INFO - Dad joke successfully retrieved for search term: 'cat'
+2026-11-15 11:29:29,625 - INFO - User returned to the previous menu.
+2026-11-15 11:29:29,959 - INFO - Dad joke successfully retrieved for search term: 'cat'
+2026-11-15 11:29:35,142 - INFO - User returned to the main menu.
+2026-11-15 11:29:39,957 - INFO - User choice to manage favorites jokes.
+2026-11-15 11:29:45,117 - INFO - User choice to view dad-jokes.
+2026-11-15 11:30:00,011 - INFO - Deleted favorite joke ID 'XgVnOK6USnb'.
+2026-11-15 11:30:06,294 - INFO - User returned from favorites management.
+2026-11-15 11:30:14,281 - INFO - User choice to view all favorites jokes.
+2026-11-15 11:30:28,033 - INFO - Entire favorites.json file deleted by user.
+2026-11-15 11:30:34,982 - INFO - User choice to manage favorites jokes.
+2026-11-15 11:30:39,149 - WARNING - The user has not saved any jokes yet.
+2026-11-15 11:30:41,288 - INFO - User choice to close application.
