@@ -8,6 +8,29 @@ import os
 
 FAVORITES_FILE = "favorites.json"
 
+JOKEAPI_CATEGORIES = {
+    "misc": "Misc",
+    "programming": "Programming",
+    "pun": "Pun",
+    "spooky": "Spooky",
+    "christmas": "Christmas",
+    "dark": "Dark",
+}
+
+CATEGORY_LABELS = {
+    "dad-jokes": "DAD",
+    "misc": "MISC",
+    "programming": "PROGRAMMING",
+    "pun": "PUN",
+    "spooky": "SPOOKY",
+    "christmas": "CHRISTMAS",
+    "dark": "DARK",
+}
+
+
+def clear_screen():
+    console.clear()
+
 
 def category_dadjokes():
     dad_url = "https://icanhazdadjoke.com/"
@@ -18,7 +41,7 @@ def category_dadjokes():
 
         if response_dad.status_code == 200:
             data = response_dad.json()
-            joke = {"id":data.get("id"),"joke":data.get("joke")}
+            joke = {"id":data.get("id"),"joke":data.get("joke"),"category":"dad-jokes"}
             logging.info(f"Dad joke successfully retrieved")
 
         else:
@@ -40,42 +63,6 @@ def category_dadjokes():
     return joke
 
 
-def category_official_jokes(category):
-    official_url = f"https://official-joke-api.appspot.com/jokes/{category}/random"
-
-    try:
-        response_official = requests.get(official_url,timeout= 5)
-
-        if response_official.status_code == 200:
-            data = response_official.json()
-
-            if isinstance(data,list) and len(data) > 0:
-                data = data[0]
-
-            full_joke = f"{data.get('setup')}\n\n{data.get('punchline')}"
-
-            joke = {"id":str(data.get("id")),
-                    "joke": full_joke}
-            logging.info(f"Official joke successfully retrieved for category: '{category}'")
-
-        else:
-            logging.error(f"HTTP-error with the official joke API. Statuscode: {response_official.status_code}")
-            if response_official.status_code == 503:
-                joke = {"id": "N/A", "joke":(
-                        f"Temporary Connection Issue\n"
-                        f"We are having trouble reaching servers right now.\n"
-                        f"This usually happens when the server is undergoing maintenance or "
-                        f"receiving too many requests.\n"
-                        f"Please try again later.")}
-            else:
-                joke = None
-
-    except requests.exceptions.RequestException as e:
-        logging.error(f"Network error occurred: {e}")
-        joke = None
-
-    return joke
-
 def category_jokeapi_jokes(category):
     jokeapi_url = f"https://v2.jokeapi.dev/joke/{category}"
 
@@ -96,7 +83,9 @@ def category_jokeapi_jokes(category):
                     delivery = data.get("delivery", "")
                     full_joke = f"{setup}\n\n{delivery}"
 
-                joke = {"id": str(data.get("id")),"joke": full_joke}
+                joke = {"id": str(data.get("id")),
+                        "joke": full_joke,
+                        "category": str(data.get("category", category)).lower()}
 
                 logging.info(f"Joke successfully retrieved from JokeAPI for category: '{category}'")
 
@@ -134,7 +123,7 @@ def fetch_dad_joke_by_keyword(keyword):
 
             if results:
                 select_joke = random.choice(results)
-                joke = {"id":select_joke.get("id"),"joke":select_joke.get("joke")}
+                joke = {"id":select_joke.get("id"),"joke":select_joke.get("joke"),"category":"dad-jokes"}
                 logging.info(f"Dad joke successfully retrieved for search term: '{keyword}'")
 
             else:
@@ -156,14 +145,101 @@ def fetch_dad_joke_by_keyword(keyword):
     return joke
 
 
+def fetch_jokeapi_joke_by_keyword(keyword):
+    search_url = "https://v2.jokeapi.dev/joke/Misc,Programming,Pun,Spooky,Christmas"
+    params = {"contains": keyword}
+
+    try:
+        response = requests.get(search_url, params=params, timeout=5)
+
+        if response.status_code == 200:
+            data = response.json()
+
+            if data.get("error"):
+                logging.error(f"JokeAPI returned an error for search term: '{keyword}'")
+                joke = None
+            else:
+                if data.get("type") == "single":
+                    full_joke = data.get("joke")
+                else:
+                    setup = data.get("setup", "")
+                    delivery = data.get("delivery", "")
+                    full_joke = f"{setup}\n\n{delivery}"
+
+                joke = {"id": str(data.get("id")),
+                        "joke": full_joke,
+                        "category": str(data.get("category", "")).lower()}
+
+                logging.info(f"Joke successfully retrieved from JokeAPI for search term: '{keyword}'")
+
+        elif response.status_code in (400, 404):
+            logging.info(f"No JokeAPI results found for search term: '{keyword}'")
+            console.print(Panel(
+                "=== JOKEAPI SEARCH ===\n\n"
+                f"No jokes found for search term: '{keyword}'",
+                title="JOKEVAULT"))
+            joke = None
+
+        else:
+            logging.error(f"HTTP-error with JokeAPI search. Statuscode: {response.status_code}")
+            if response.status_code == 503:
+                joke = {"id": "N/A", "joke": (
+                    f"Temporary Connection Issue\n"
+                    f"We are having trouble reaching servers right now.\n"
+                    f"This usually happens when the server is undergoing maintenance or "
+                    f"receiving too many requests.\n"
+                    f"Please try again later.")}
+            else:
+                joke = None
+
+    except requests.exceptions.RequestException as e:
+        logging.error(f"Network error while searching JokeAPI for '{keyword}': {e}")
+        joke = None
+
+    return joke
+
+
+def get_new_joke(category, previous_joke=None, keyword=None, max_attempts=10):
+    previous_id = previous_joke.get("id") if previous_joke else None
+
+    joke = None
+    for _ in range(max_attempts):
+        if category in JOKEAPI_CATEGORIES:
+            joke = category_jokeapi_jokes(JOKEAPI_CATEGORIES[category])
+        elif category == "dad-jokes":
+            joke = category_dadjokes()
+        elif category == "keyword-dad":
+            joke = fetch_dad_joke_by_keyword(keyword)
+        elif category == "keyword-jokeapi":
+            joke = fetch_jokeapi_joke_by_keyword(keyword)
+        else:
+            logging.error(f"Unknown category selected in get_new_joke: '{category}'")
+            return None
+
+        if joke is None or joke.get("id") in (None, "N/A"):
+            return joke
+
+        if previous_id is None or joke.get("id") != previous_id:
+            return joke
+
+        logging.info(f"Duplicate joke ID '{previous_id}' returned, retrying for a different joke.")
+
+    return joke
+
+
 def menu_joke(current_joke,category,keyword= None):
       while True:
+        if current_joke:
+            clear_screen()
         joke_text = current_joke["joke"] if current_joke else "Could not retrieve a joke."
         joke_id = current_joke["id"] if current_joke else "N/A"
-        if category in ("keyword", "dad-jokes"):
-            category_without_keyword  = "Dad joke"
+        if category in ("keyword-dad", "dad-jokes"):
+            category_without_keyword = "Dad joke"
+        elif category == "keyword-jokeapi":
+            joke_category = (current_joke or {}).get("category") if current_joke else None
+            category_without_keyword = joke_category.capitalize() if joke_category else "JokeAPI joke"
         else:
-            category_without_keyword = category
+            category_without_keyword = category.capitalize()
 
 
         if joke_id == "N/A":
@@ -199,20 +275,12 @@ def menu_joke(current_joke,category,keyword= None):
                     break
                 case "2":
                     logging.info("User choice to use the same settings for a new joke.")
-                    match category:
-                        case "general" | "programming" | "knock-knock":
-                            current_joke = category_official_jokes(category)
-                        case "pun" | "spooky" | "christmas":
-                            current_joke = category_jokeapi_jokes(category)
-                        case "dad-jokes":
-                            current_joke = category_dadjokes()
-                        case "keyword":
-                            current_joke = fetch_dad_joke_by_keyword(keyword)
-                        case _:
-                            logging.error(f"Unknown category selected in menu_joke: '{category}'")
-                            print("Unknown category error.")
-                            input("Press Enter to return to the previous menu...")
-                            break
+                    new_joke = get_new_joke(category, previous_joke=current_joke, keyword=keyword)
+                    if new_joke is None:
+                        print("Could not retrieve a new joke. Please try again.")
+                        input("Press Enter to return to the previous menu...")
+                        break
+                    current_joke = new_joke
                 case "3":
                     logging.info("User returned to the previous menu.")
                     break
@@ -239,45 +307,60 @@ def load_favorites():
 
     try:
         with open(FAVORITES_FILE, "r" , encoding="utf-8") as file:
-            return json.load(file)
+            favorites = json.load(file)
     except (json.JSONDecodeError, OSError) as e:
         logging.error(f"Error reading favorites file: {e}")
         return None
 
+    legacy_keys = [key for key in ("general", "knock-knock") if key in favorites]
+    if legacy_keys:
+        for key in legacy_keys:
+            favorites.pop(key, None)
+            logging.info(f"Removed legacy official-API favorites category '{key}'.")
+        try:
+            with open(FAVORITES_FILE, "w", encoding="utf-8") as file:
+                json.dump(favorites, file, indent=4)
+        except OSError as e:
+            logging.error(f"Failed to migrate favorites file: {e}")
+
+    return favorites
+
 
 def save_favorites(category, joke_data):
-    if category == "keyword":
-        category = "dad-jokes"
-    if not joke_data or joke_data.get("id") == "N/A":
+    if not joke_data or joke_data.get("id") in (None, "N/A"):
         logging.warning("Attempted to save an invalid joke.")
         return False, "Cannot save an invalid joke."
+
+    storage_category = joke_data.get("category") or category
+    if storage_category in ("keyword", "keyword-dad", "keyword-jokeapi"):
+        storage_category = "dad-jokes"
 
     favorites = load_favorites()
 
     if favorites is None:
         favorites = {
             "dad-jokes": [],
-            "general": [],
+            "misc": [],
             "programming": [],
-            "knock-knock": [],
             "pun": [],
             "spooky": [],
-            "christmas": [] ,}
+            "christmas": [],
+            "dark": [] ,}
 
-    if category not in favorites:
-        favorites[category] = []
+    if storage_category not in favorites:
+        favorites[storage_category] = []
 
-    existing_ids = [j["id"] for j in favorites[category]]
+    existing_ids = [j["id"] for j in favorites[storage_category]]
     if joke_data["id"] in existing_ids:
-        logging.info(f"Joke ID '{joke_data['id']}' already saved in category '{category}'.")
+        logging.info(f"Joke ID '{joke_data['id']}' already saved in category '{storage_category}'.")
         return False, "This joke is already in your favorites!!"
 
-    favorites[category].append(joke_data)
+    favorites[storage_category].append(joke_data)
 
     try:
         with open(FAVORITES_FILE, "w", encoding="utf-8") as file:
             json.dump(favorites, file, indent=4)
-        logging.info(f"joke ID '{joke_data['id']}' successfully saved to '{category}'.")
+        logging.info(f"joke ID '{joke_data['id']}' successfully saved to '{storage_category}'.")
         return True, "Joke saved successfully to favorites!!"
 
     except OSError as e:
@@ -287,6 +370,7 @@ def save_favorites(category, joke_data):
 
 def display_favorites_and_manage_database(category=None):
     while True:
+        clear_screen()
         favorites = load_favorites()
         if favorites is None:
             console.print(Panel("=== FAVORITES ===\n\n"
@@ -309,13 +393,27 @@ def display_favorites_and_manage_database(category=None):
             input("Press Enter to return...")
             return
     
-        category_name = category.upper() if category else "".strip()
-        output_text = ""
-        for idx, item in enumerate(jokes_to_show,1):
-            output_text += f"joke #{idx} (ID: {item['id']})\n{item['joke']}\n\n"
-    
-        console.print(Panel(output_text.strip(),
-        title=f"FAVORITE {category_name} JOKES"))
+        if category:
+            category_name = CATEGORY_LABELS.get(category, category.upper())
+            output_text = ""
+            for idx, item in enumerate(jokes_to_show,1):
+                output_text += f"joke #{idx} (ID: {item['id']})\n{item['joke']}\n\n"
+
+            console.print(Panel(output_text.strip(),
+            title=f"FAVORITE {category_name} JOKES"))
+        else:
+            counter = 1
+            for cat, items in favorites.items():
+                if not items:
+                    continue
+
+                output_text = ""
+                for item in items:
+                    output_text += f"joke #{counter} (ID: {item['id']})\n{item['joke']}\n\n"
+                    counter += 1
+
+                console.print(Panel(output_text.strip(),
+                title=f"FAVORITE {CATEGORY_LABELS.get(cat, cat.upper())} JOKES"))
     
         clear_label = f"Delete ALL jokes in '{category}'" if category else "Delete ALL favorites"
         console.print(Panel(
@@ -354,6 +452,8 @@ def display_favorites_and_manage_database(category=None):
 
 def get_random_favorite_joke(category= None):
     favorites = load_favorites()
+    if not favorites:
+        return None, "No saved jokes found."
     jokes_list = []
 
     if category:
@@ -373,6 +473,7 @@ def get_random_favorite_joke(category= None):
 
 
 def display_random_favorite(category=None):
+    clear_screen()
     joke, message = get_random_favorite_joke(category=category)
 
     if not joke:
@@ -411,7 +512,7 @@ def delete_favorite_by_index(index, category= None):
         favorites[cat] = [item for item in item_list if item.get("id") != target_id]
         if len(favorites[cat]) < orig_len:
             deleted = True
-        break
+            break
 
     if not deleted:
         return False, "Could not locate joke to delete."

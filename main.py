@@ -1,9 +1,10 @@
 from rich.console import Console
 from rich.panel import Panel
 from datetime import datetime
-from api_storage import category_dadjokes, fetch_dad_joke_by_keyword, display_favorites_and_manage_database, \
+from api_storage import category_dadjokes, fetch_dad_joke_by_keyword, fetch_jokeapi_joke_by_keyword, \
+    display_favorites_and_manage_database, \
     load_favorites, menu_joke, \
-    category_official_jokes, display_random_favorite, category_jokeapi_jokes
+    display_random_favorite, category_jokeapi_jokes, clear_screen
 import logging
 
 
@@ -27,12 +28,13 @@ def time_check():
 
 def main_menu():
     while True:
+        clear_screen()
         greeting = time_check()
         console.print(Panel(
             "=== MAIN MENU ===\n\n"
             f"{greeting}, please choose one of the options from the menu below.\n"
             "1. Fetch a Joke by Category\n"
-            "2. Search for a Joke by keyword(s) (Dad-jokes)\n"
+            "2. Search for a Joke by keyword(s)\n"
             "3. Manage Favorites Jokes\n"
             "4. close application\n",
             title="JOKEVAULT"))
@@ -66,16 +68,17 @@ def main_menu():
 
 def category_menu():
     while True:
+        clear_screen()
         console.print(Panel(
             "=== CATEGORY MENU ===\n\n"
             "Please choose one of the category's for a joke from the menu below.\n"
             "1. Dad-jokes\n"
-            "2. General jokes\n"
-            "3. Pun jokes\n"
-            "4. Spooky jokes\n"
-            "5. Christmas jokes\n"
-            "6. Programming jokes\n"
-            "7. Knock-knock jokes\n"
+            "2. Misc jokes\n"
+            "3. Programming jokes\n"
+            "4. Pun jokes\n"
+            "5. Spooky jokes\n"
+            "6. Christmas jokes\n"
+            "7. Dark jokes\n"
             "8. Back to main menu\n",
             title="JOKEVAULT"))
         choice = input("Make a choice (1-8): ").strip()
@@ -86,29 +89,29 @@ def category_menu():
                 joke = category_dadjokes()
                 menu_joke(current_joke=joke, category="dad-jokes")
             case "2":
-                logging.info("User choice to fetch a general joke.")
-                joke = category_official_jokes("general")
-                menu_joke(current_joke=joke, category="general")
+                logging.info("User choice to fetch a misc joke.")
+                joke = category_jokeapi_jokes("Misc")
+                menu_joke(current_joke=joke, category="misc")
             case "3":
-                logging.info("User choice to fetch a pun joke.")
-                joke = category_jokeapi_jokes("pun")
-                menu_joke(current_joke=joke, category="pun")
-            case "4":
-                logging.info("User choice to fetch a spooky joke.")
-                joke = category_jokeapi_jokes("spooky")
-                menu_joke(current_joke=joke, category="spooky")
-            case "5":
-                logging.info("User choice to fetch a christmas joke.")
-                joke = category_jokeapi_jokes("christmas")
-                menu_joke(current_joke=joke, category="christmas")
-            case "6":
                 logging.info("User choice to fetch a programming joke.")
-                joke = category_official_jokes("programming")
+                joke = category_jokeapi_jokes("Programming")
                 menu_joke(current_joke=joke, category="programming")
+            case "4":
+                logging.info("User choice to fetch a pun joke.")
+                joke = category_jokeapi_jokes("Pun")
+                menu_joke(current_joke=joke, category="pun")
+            case "5":
+                logging.info("User choice to fetch a spooky joke.")
+                joke = category_jokeapi_jokes("Spooky")
+                menu_joke(current_joke=joke, category="spooky")
+            case "6":
+                logging.info("User choice to fetch a christmas joke.")
+                joke = category_jokeapi_jokes("Christmas")
+                menu_joke(current_joke=joke, category="christmas")
             case "7":
-                logging.info("User choice to fetch a knock-knock joke.")
-                joke = category_official_jokes("knock-knock")
-                menu_joke(current_joke=joke, category="knock-knock")
+                logging.info("User choice to fetch a dark joke.")
+                joke = category_jokeapi_jokes("Dark")
+                menu_joke(current_joke=joke, category="dark")
             case "8":
                 logging.info("User returned to the main menu.")
                 break
@@ -121,17 +124,18 @@ def category_menu():
 
 def manage_favorites_menu():
     while True:
+        clear_screen()
         console.print(Panel(
             "=== FAVORITES MENU ===\n\n"
             "Please choose one of the options from the menu below.\n"
             "1. View all favorites jokes\n"
             "2. Favorite Dad jokes\n"
-            "3. Favorite General jokes\n"
+            "3. Favorite Misc jokes\n"
             "4. Favorite Programming jokes\n"
-            "5. Favorite Knock-knock jokes\n"
-            "6. Favorite Pun jokes\n"
-            "7. Favorite Spooky jokes\n"
-            "8. Favorite Christmas jokes\n"
+            "5. Favorite Pun jokes\n"
+            "6. Favorite Spooky jokes\n"
+            "7. Favorite Christmas jokes\n"
+            "8. Favorite Dark jokes\n"
             "9. Random joke\n"
             "10. Back to main menu\n",
             title="JOKEVAULT"))
@@ -148,23 +152,23 @@ def manage_favorites_menu():
                 logging.info("User choice to view dad-jokes.")
                 display_favorites_and_manage_database("dad-jokes")
             case "3":
-                logging.info("User choice to view general jokes.")
-                display_favorites_and_manage_database("general")
+                logging.info("User choice to view misc jokes.")
+                display_favorites_and_manage_database("misc")
             case "4":
                 logging.info("User choice to view programming jokes.")
                 display_favorites_and_manage_database("programming")
             case "5":
-                logging.info("User choice to view knock-knock jokes.")
-                display_favorites_and_manage_database("knock-knock")
-            case "6":
                 logging.info("User choice to view Pun jokes.")
                 display_favorites_and_manage_database("pun")
-            case "7":
+            case "6":
                 logging.info("User choice to view spooky jokes.")
                 display_favorites_and_manage_database("spooky")
-            case "8":
+            case "7":
                 logging.info("User choice to view christmas jokes.")
                 display_favorites_and_manage_database("christmas")
+            case "8":
+                logging.info("User choice to view dark jokes.")
+                display_favorites_and_manage_database("dark")
             case "9":
                 logging.info("User choice to view random jokes.")
                 display_random_favorite()
@@ -180,26 +184,55 @@ def manage_favorites_menu():
 
 def search_joke_by_keyword():
     while True:
+        clear_screen()
         console.print(Panel(
-            "=== DAD JOKES BY KEYWORD ===\n\n"
-            "Enter keyword(s) to search for (e.g. 'shoe belt')\n"
-            f"If you want to stop searching, type 'main'",
-            title= "JOKEVAULT"))
-        keyword = input("SEARCH: ").lower().strip()
+            "=== SEARCH BY KEYWORD ===\n\n"
+            "Where do you want to search?\n"
+            "1. Dad-jokes\n"
+            "2. JokeAPI (Misc, Programming, Pun, Spooky, Christmas)\n"
+            "3. Back to main menu\n",
+            title="JOKEVAULT"))
+        choice = input("Make a choice (1-3): ").strip()
 
-        if keyword == "main":
+        if choice == "3":
             logging.info("User returned to the main menu.")
-            break
-        elif not keyword:
-            print("Please enter a search term.")
-            input("Press Enter to try again...\n")
+            return
+        elif choice == "1":
+            source_name = "Dad-jokes"
+            category = "keyword-dad"
+            fetch_joke = fetch_dad_joke_by_keyword
+        elif choice == "2":
+            source_name = "JokeAPI"
+            category = "keyword-jokeapi"
+            fetch_joke = fetch_jokeapi_joke_by_keyword
+        else:
+            logging.warning(f"Invalid input chosen in search_joke_by_keyword: '{choice}'")
+            print("Invalid choice, please select 1, 2, or 3.")
+            input("Press Enter to try again...")
             continue
 
-        else:
-            logging.info(f"User choice to search for '{keyword}'.")
-            joke = fetch_dad_joke_by_keyword(keyword)
-            menu_joke(current_joke= joke, category= "keyword", keyword= keyword)
-            fetch_dad_joke_by_keyword(keyword)
+        while True:
+            clear_screen()
+            console.print(Panel(
+                f"=== {source_name.upper()} BY KEYWORD ===\n\n"
+                "Enter keyword(s) to search for (e.g. 'shoe belt')\n"
+                "Type 'back' to change search source or 'main' to return to the main menu.",
+                title="JOKEVAULT"))
+            keyword = input("SEARCH: ").lower().strip()
+
+            if keyword == "main":
+                logging.info("User returned to the main menu.")
+                return
+            elif keyword == "back":
+                break
+            elif not keyword:
+                print("Please enter a search term.")
+                input("Press Enter to try again...\n")
+                continue
+
+            logging.info(f"User choice to search '{source_name}' for '{keyword}'.")
+            joke = fetch_joke(keyword)
+            menu_joke(current_joke=joke, category=category, keyword=keyword)
 
 console = Console()
 main_menu()

@@ -1,3 +1,7 @@
 .idea
 .venv
+__pycache__/
+*.pyc
 favorites.json
+opencode.json
+app.log
